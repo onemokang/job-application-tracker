@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-11-30T23:37Z",
+      "date": "2026-11-30",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "new",
+          "text": "Snowflake: +1 new role (e.g. SWE — Engineering Systems, Continuous Integratio)"
+        }
+      ]
+    },
+    {
       "id": "2026-11-23T22:12Z",
       "date": "2026-11-23",
       "source": "robot",
