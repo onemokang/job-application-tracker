@@ -407,8 +407,15 @@ function openSheet(id) {
   const s = stepById(id);
   if (!s) return;
   const done = isDone(id);
-  const probs = (s.problems || []).map((p, i) =>
-    `<li><label><input type="checkbox" data-p="${i}" ${PROG.probs[`${id}:${i}`] ? "checked" : ""}>${esc(p)}</label></li>`).join("");
+  const probUrl = (p) => {
+    const v = (s.plinks || {})[p];
+    if (!v) return "";
+    return /^https?:/.test(v) ? v : `https://neetcode.io/problems/${v}/question`;
+  };
+  const probs = (s.problems || []).map((p, i) => {
+    const u = probUrl(p);
+    return `<li><label><input type="checkbox" data-p="${i}" ${PROG.probs[`${id}:${i}`] ? "checked" : ""}>${esc(p)}</label>${u ? `<a class="pk" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(p)}">↗</a>` : ""}</li>`;
+  }).join("");
   $("#sheetRoot").innerHTML = `
     <div id="sheetBg"></div>
     <div id="sheet" role="dialog">

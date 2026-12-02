@@ -91,6 +91,11 @@
             "Valid Anagram",
             "Two Sum"
           ],
+          "plinks": {
+            "Contains Duplicate": "duplicate-integer",
+            "Valid Anagram": "is-anagram",
+            "Two Sum": "two-integer-sum"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/19%20-%20Blank-file%20test.md"
         }
       ],
@@ -160,6 +165,16 @@
             "Product of Array Except Self",
             "Longest Consecutive Sequence"
           ],
+          "plinks": {
+            "Contains Duplicate": "duplicate-integer",
+            "Valid Anagram": "is-anagram",
+            "Two Sum": "two-integer-sum",
+            "Group Anagrams": "anagram-groups",
+            "Top K Frequent Elements": "top-k-elements-in-list",
+            "Encode and Decode Strings": "string-encode-and-decode",
+            "Product of Array Except Self": "products-of-array-discluding-self",
+            "Longest Consecutive Sequence": "longest-consecutive-sequence"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/01%20-%20Arrays%20%26%20Hashing.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -174,6 +189,11 @@
             "3Sum",
             "Container With Most Water"
           ],
+          "plinks": {
+            "Valid Palindrome": "is-palindrome",
+            "3Sum": "three-integer-sum",
+            "Container With Most Water": "max-water-container"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/02%20-%20Two%20Pointers.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -189,6 +209,12 @@
             "Longest Repeating Character Replacement",
             "Minimum Window Substring"
           ],
+          "plinks": {
+            "Best Time to Buy and Sell Stock": "buy-and-sell-crypto",
+            "Longest Substring Without Repeating Characters": "longest-substring-without-duplicates",
+            "Longest Repeating Character Replacement": "longest-repeating-substring-with-replacement",
+            "Minimum Window Substring": "minimum-window-with-characters"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/03%20-%20Sliding%20Window.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -273,6 +299,11 @@
             "Find Minimum in Rotated Sorted Array",
             "Search in Rotated Sorted Array"
           ],
+          "plinks": {
+            "Valid Parentheses": "validate-parentheses",
+            "Find Minimum in Rotated Sorted Array": "find-minimum-in-rotated-sorted-array",
+            "Search in Rotated Sorted Array": "find-target-in-rotated-sorted-array"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/04%20-%20Stack%20%2B%20Binary%20Search.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -290,6 +321,14 @@
             "Remove Nth Node From End of List",
             "Merge k Sorted Lists"
           ],
+          "plinks": {
+            "Reverse Linked List": "reverse-a-linked-list",
+            "Merge Two Sorted Lists": "merge-two-sorted-linked-lists",
+            "Linked List Cycle": "linked-list-cycle-detection",
+            "Reorder List": "reorder-linked-list",
+            "Remove Nth Node From End of List": "remove-node-from-end-of-linked-list",
+            "Merge k Sorted Lists": "merge-k-sorted-linked-lists"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/05%20-%20Linked%20List.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -323,6 +362,13 @@
             "Subtree of Another Tree",
             "Lowest Common Ancestor of a Binary Search Tree"
           ],
+          "plinks": {
+            "Invert Binary Tree": "invert-a-binary-tree",
+            "Maximum Depth of Binary Tree": "depth-of-binary-tree",
+            "Same Tree": "same-binary-tree",
+            "Subtree of Another Tree": "subtree-of-a-binary-tree",
+            "Lowest Common Ancestor of a Binary Search Tree": "lowest-common-ancestor-in-binary-search-tree"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/06%20-%20Trees%2C%20part%201.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -358,6 +404,14 @@
             "Binary Tree Maximum Path Sum",
             "Serialize and Deserialize Binary Tree"
           ],
+          "plinks": {
+            "Binary Tree Level Order Traversal": "level-order-traversal-of-binary-tree",
+            "Validate Binary Search Tree": "valid-binary-search-tree",
+            "Kth Smallest Element in a BST": "kth-smallest-integer-in-bst",
+            "Construct Binary Tree from Preorder and Inorder Traversal": "binary-tree-from-preorder-and-inorder-traversal",
+            "Binary Tree Maximum Path Sum": "binary-tree-maximum-path-sum",
+            "Serialize and Deserialize Binary Tree": "serialize-and-deserialize-binary-tree"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/07%20-%20Trees%2C%20part%202.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -390,6 +444,14 @@
             "Word Search II",
             "Find Median from Data Stream"
           ],
+          "plinks": {
+            "Combination Sum": "combination-target-sum",
+            "Word Search": "search-for-word",
+            "Implement Trie (Prefix Tree)": "implement-prefix-tree",
+            "Design Add and Search Words Data Structure": "design-word-search-data-structure",
+            "Word Search II": "search-for-word-ii",
+            "Find Median from Data Stream": "find-median-in-a-data-stream"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/08%20-%20Backtracking%2C%20Tries%2C%20Heap.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -483,6 +545,15 @@
             "Graph Valid Tree",
             "Alien Dictionary"
           ],
+          "plinks": {
+            "Number of Islands": "count-number-of-islands",
+            "Clone Graph": "clone-graph",
+            "Pacific Atlantic Water Flow": "pacific-atlantic-water-flow",
+            "Course Schedule": "course-schedule",
+            "Number of Connected Components in an Undirected Graph": "count-connected-components",
+            "Graph Valid Tree": "valid-tree",
+            "Alien Dictionary": "foreign-dictionary"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/09%20-%20Graphs.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -501,6 +572,15 @@
             "Meeting Rooms",
             "Meeting Rooms II"
           ],
+          "plinks": {
+            "Maximum Subarray": "maximum-subarray",
+            "Jump Game": "jump-game",
+            "Insert Interval": "insert-new-interval",
+            "Merge Intervals": "merge-intervals",
+            "Non-overlapping Intervals": "non-overlapping-intervals",
+            "Meeting Rooms": "meeting-schedule",
+            "Meeting Rooms II": "meeting-schedule-ii"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/10%20-%20Greedy%20%2B%20Intervals.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -593,6 +673,18 @@
             "Word Break",
             "Longest Increasing Subsequence"
           ],
+          "plinks": {
+            "Climbing Stairs": "climbing-stairs",
+            "House Robber": "house-robber",
+            "House Robber II": "house-robber-ii",
+            "Longest Palindromic Substring": "longest-palindromic-substring",
+            "Palindromic Substrings": "palindromic-substrings",
+            "Decode Ways": "decode-ways",
+            "Coin Change": "coin-change",
+            "Maximum Product Subarray": "maximum-product-subarray",
+            "Word Break": "word-break",
+            "Longest Increasing Subsequence": "longest-increasing-subsequence"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/11%20-%201-D%20Dynamic%20Programming.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -606,6 +698,10 @@
             "Unique Paths",
             "Longest Common Subsequence"
           ],
+          "plinks": {
+            "Unique Paths": "count-paths",
+            "Longest Common Subsequence": "longest-common-subsequence"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/12%20-%202-D%20Dynamic%20Programming.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -678,6 +774,11 @@
             "Spiral Matrix",
             "Set Matrix Zeroes"
           ],
+          "plinks": {
+            "Rotate Image": "rotate-matrix",
+            "Spiral Matrix": "spiral-matrix",
+            "Set Matrix Zeroes": "set-zeroes-in-matrix"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/13%20-%20Math%20%26%20Geometry.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -706,6 +807,13 @@
             "Missing Number",
             "Sum of Two Integers"
           ],
+          "plinks": {
+            "Number of 1 Bits": "number-of-one-bits",
+            "Counting Bits": "counting-bits",
+            "Reverse Bits": "reverse-bits",
+            "Missing Number": "missing-number",
+            "Sum of Two Integers": "sum-of-two-integers"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/14%20-%20Bit%20Manipulation.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -746,12 +854,17 @@
           "src": "NeetCode · NeetCode 150",
           "title": "Checkpoint: 3 unseen mediums, 30 min each",
           "note": "Pass = 2 of 3. Fail = push the apply date back 2 weeks.",
-          "link": "https://neetcode.io/practice",
+          "link": "https://neetcode.io/practice/practice/neetcode150",
           "problems": [
             "Daily Temperatures",
             "Koko Eating Bananas",
             "Binary Tree Right Side View"
           ],
+          "plinks": {
+            "Daily Temperatures": "daily-temperatures",
+            "Koko Eating Bananas": "eating-bananas",
+            "Binary Tree Right Side View": "binary-tree-right-side-view"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/22%20-%20Checkpoint%20test.md"
         }
       ],
@@ -872,7 +985,7 @@
           "type": "problems",
           "src": "NeetCode · NeetCode 150",
           "title": "Arrays, Stack, Binary Search",
-          "link": "https://neetcode.io/practice",
+          "link": "https://neetcode.io/practice/practice/neetcode150",
           "problems": [
             "Valid Sudoku",
             "Min Stack",
@@ -881,6 +994,14 @@
             "Search a 2D Matrix",
             "Time Based Key-Value Store"
           ],
+          "plinks": {
+            "Valid Sudoku": "valid-sudoku",
+            "Min Stack": "minimum-stack",
+            "Generate Parentheses": "generate-parentheses",
+            "Car Fleet": "car-fleet",
+            "Search a 2D Matrix": "search-2d-matrix",
+            "Time Based Key-Value Store": "time-based-key-value-store"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/15%20-%20Arrays%2C%20Stack%2C%20Binary%20Search.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -889,7 +1010,7 @@
           "type": "problems",
           "src": "NeetCode · NeetCode 150",
           "title": "Linked List, Heap",
-          "link": "https://neetcode.io/practice",
+          "link": "https://neetcode.io/practice/practice/neetcode150",
           "problems": [
             "Add Two Numbers",
             "Copy List With Random Pointer",
@@ -898,6 +1019,14 @@
             "K Closest Points to Origin",
             "Task Scheduler"
           ],
+          "plinks": {
+            "Add Two Numbers": "add-two-numbers",
+            "Copy List With Random Pointer": "copy-linked-list-with-random-pointer",
+            "LRU Cache": "lru-cache",
+            "Kth Largest Element In An Array": "kth-largest-element-in-an-array",
+            "K Closest Points to Origin": "k-closest-points-to-origin",
+            "Task Scheduler": "task-scheduling"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/16%20-%20Linked%20List%2C%20Heap.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -939,7 +1068,7 @@
           "type": "problems",
           "src": "NeetCode · NeetCode 150",
           "title": "Backtracking, Graphs",
-          "link": "https://neetcode.io/practice",
+          "link": "https://neetcode.io/practice/practice/neetcode150",
           "problems": [
             "Subsets",
             "Permutations",
@@ -948,6 +1077,14 @@
             "Redundant Connection",
             "Network Delay Time"
           ],
+          "plinks": {
+            "Subsets": "subsets",
+            "Permutations": "permutations",
+            "Combination Sum II": "combination-target-sum-ii",
+            "Rotting Oranges": "rotting-fruit",
+            "Redundant Connection": "redundant-connection",
+            "Network Delay Time": "network-delay-time"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/17%20-%20Backtracking%2C%20Graphs.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -956,7 +1093,7 @@
           "type": "problems",
           "src": "NeetCode · NeetCode 150",
           "title": "Dynamic Programming",
-          "link": "https://neetcode.io/practice",
+          "link": "https://neetcode.io/practice/practice/neetcode150",
           "problems": [
             "Partition Equal Subset Sum",
             "Target Sum",
@@ -965,6 +1102,14 @@
             "Edit Distance",
             "Best Time to Buy and Sell Stock with Cooldown"
           ],
+          "plinks": {
+            "Partition Equal Subset Sum": "partition-equal-subset-sum",
+            "Target Sum": "target-sum",
+            "Coin Change II": "coin-change-ii",
+            "Interleaving String": "interleaving-string",
+            "Edit Distance": "edit-distance",
+            "Best Time to Buy and Sell Stock with Cooldown": "buy-and-sell-crypto-with-cooldown"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/18%20-%20Dynamic%20Programming.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
@@ -1045,13 +1190,18 @@
           "src": "NeetCode 150 + AI Coding",
           "title": "Final test: 3 unseen mediums + 1 AI problem, 45 min each",
           "note": "Pass = 3 of 4. Fail = apply 2 weeks later.",
-          "link": "https://neetcode.io/practice",
+          "link": "https://neetcode.io/practice/practice/neetcode150",
           "problems": [
             "Evaluate Reverse Polish Notation",
             "Gas Station",
             "Palindrome Partitioning",
             "Word Bag Maximizer (Hard), AI mode"
           ],
+          "plinks": {
+            "Evaluate Reverse Polish Notation": "evaluate-reverse-polish-notation",
+            "Gas Station": "gas-station",
+            "Palindrome Partitioning": "palindrome-partitioning"
+          },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/23%20-%20Final%20test.md"
         },
         {
