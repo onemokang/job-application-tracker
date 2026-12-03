@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-03T21:48Z",
+      "date": "2026-12-03",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "new",
+          "text": "Coinbase: +1 new role (e.g. SWE)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02T08:12Z",
       "date": "2026-12-02",
       "source": "robot",
@@ -246,29 +257,6 @@
         {
           "k": "site",
           "text": "Added 3 rules and the problem-solving framework from your old plan."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-15T21:10Z",
-      "date": "2026-11-15",
-      "source": "site",
-      "bullets": [
-        {
-          "k": "site",
-          "text": "Applications now start Feb 1. Study runs to Jan 31 with a final test."
-        },
-        {
-          "k": "site",
-          "text": "Prep map is 14 worlds, easy to boss. Harder terrain as you go."
-        },
-        {
-          "k": "site",
-          "text": "Dark map has its own scenery and lights."
-        },
-        {
-          "k": "site",
-          "text": "Added 24 NeetCode 150 mediums and 5 mocks before applying."
         }
       ]
     }
