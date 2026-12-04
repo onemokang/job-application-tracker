@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-04T19:24Z",
+      "date": "2026-12-04",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "new",
+          "text": "Coinbase: +1 new role (e.g. SWE)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03T21:48Z",
       "date": "2026-12-03",
       "source": "robot",
@@ -238,25 +249,6 @@
         {
           "k": "site",
           "text": "Removed the difficulty words. Dots show difficulty."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-15T22:30Z",
-      "date": "2026-11-15",
-      "source": "site",
-      "bullets": [
-        {
-          "k": "site",
-          "text": "Prep map now has the 35 Beginner DSA lessons, by name."
-        },
-        {
-          "k": "site",
-          "text": "Each step links to your notes in lc-stuff (private repo)."
-        },
-        {
-          "k": "site",
-          "text": "Added 3 rules and the problem-solving framework from your old plan."
         }
       ]
     }
