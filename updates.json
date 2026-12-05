@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-05T18:53Z",
+      "date": "2026-12-05",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "new",
+          "text": "DoorDash: +1 new role (e.g. SWE, Compute)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04T19:24Z",
       "date": "2026-12-04",
       "source": "robot",
@@ -226,29 +237,6 @@
         {
           "k": "site",
           "text": "Slowed the map animations (boats, butterflies, birds, pulses, cars)."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-15T23:30Z",
-      "date": "2026-11-15",
-      "source": "site",
-      "bullets": [
-        {
-          "k": "site",
-          "text": "Install it as an app: Share → Add to Home Screen (iPhone) or Install app (Chrome). Same sync."
-        },
-        {
-          "k": "site",
-          "text": "Each of the 14 worlds now has its own scenery, light and dark."
-        },
-        {
-          "k": "site",
-          "text": "Light map now moves: clouds, birds, rain, snow, cars, fireworks and more."
-        },
-        {
-          "k": "site",
-          "text": "Removed the difficulty words. Dots show difficulty."
         }
       ]
     }
