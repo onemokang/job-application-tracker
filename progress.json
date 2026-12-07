@@ -24,12 +24,9 @@
     "dsa-a:6": 1,
     "dsa-a:7": 1,
     "dsa-h:0": 1,
-    "dsa-h:1": 1,
-    "b-arr:0": 1
+    "dsa-h:1": 1
   },
-  "grade": {
-    "b-arr:0": "clean"
-  },
+  "grade": {},
   "redo": {},
-  "updatedAt": "2026-12-07T05:17:52.478Z"
+  "updatedAt": "2026-12-07T05:18:01.111Z"
 }
