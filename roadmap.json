@@ -224,7 +224,13 @@
           "src": "Self",
           "title": "Redo every miss from an empty file",
           "note": "No notes. If you miss it twice, rewatch the video.",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-arr",
+            "b-two",
+            "b-win"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
       ],
       "diff": 1
@@ -377,7 +383,13 @@
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-stk",
+            "b-ll",
+            "b-tr1"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
       ],
       "diff": 2
@@ -493,7 +505,12 @@
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-tr2",
+            "b-bt"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
       ],
       "diff": 2
@@ -629,7 +646,12 @@
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-gr",
+            "b-int"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
       ],
       "diff": 3
@@ -750,7 +772,12 @@
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-dp1",
+            "b-dp2"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
       ],
       "diff": 4
@@ -838,7 +865,24 @@
           "type": "redo",
           "src": "Self",
           "title": "Timed redo: 10 Blind 75 problems you missed, 25 min each",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/21%20-%20Timed%20redo.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/21%20-%20Timed%20redo.md",
+          "redoFrom": [
+            "b-arr",
+            "b-two",
+            "b-win",
+            "b-stk",
+            "b-ll",
+            "b-tr1",
+            "b-tr2",
+            "b-bt",
+            "b-gr",
+            "b-int",
+            "b-dp1",
+            "b-dp2",
+            "b-math",
+            "b-bit"
+          ],
+          "how": "Open this step to see every Blind 75 problem you marked Shaky or Missed. Pick the 10 you are least sure of and redo each from an empty file in 25 min."
         },
         {
           "id": "pat",
@@ -1050,7 +1094,12 @@
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "n-1",
+            "n-2"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
       ]
     },
@@ -1150,7 +1199,12 @@
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md"
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "n-3",
+            "n-4"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
       ]
     },

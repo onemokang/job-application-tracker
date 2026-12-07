@@ -232,7 +232,17 @@ details .more{font-size:12.5px;color:var(--muted);margin-top:6px;display:grid;ga
 #sheet h3{font-size:19px;margin:4px 0 6px;letter-spacing:-.01em}
 #sheet .nt{font-size:13.5px;color:var(--muted);margin-bottom:10px}
 #sheet .pl{list-style:none;padding:0;display:grid;gap:6px;margin:10px 0}
-#sheet .pl li{display:flex;gap:6px;align-items:stretch}
+#sheet .pl li{display:grid;gap:6px}
+#sheet .pl .r1{display:flex;gap:6px;align-items:stretch}
+#sheet .pl .gr{display:flex;gap:6px}
+#sheet .pl .gb{flex:1;padding:6px 4px;border-radius:9px;border:1.5px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:700;cursor:pointer}
+#sheet .pl .gb.clean.on{background:var(--green);border-color:var(--green);color:#fff}
+#sheet .pl .gb.shaky.on{background:#e8a317;border-color:#e8a317;color:#fff}
+#sheet .pl .gb.missed.on{background:#e5484d;border-color:#e5484d;color:#fff}
+#sheet .pl .bd{margin-left:auto;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:2px 7px;border-radius:999px;color:#fff}
+#sheet .pl .bd.shaky{background:#e8a317}
+#sheet .pl .bd.missed{background:#e5484d}
+#sheet .pl .empty{font-size:13px;color:var(--muted);padding:10px 2px}
 #sheet .pl label{flex:1;min-width:0;display:flex;gap:10px;align-items:center;padding:9px 11px;border-radius:11px;background:var(--surface2);font-size:13.5px;font-weight:600;cursor:pointer}
 #sheet .pl a.pk{display:flex;align-items:center;justify-content:center;width:42px;flex:none;border-radius:11px;background:var(--primary-soft);color:var(--primary);font-weight:800;font-size:15px;text-decoration:none}
 #sheet .pl input{width:18px;height:18px;accent-color:var(--green)}

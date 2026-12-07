@@ -213,9 +213,13 @@ async function toggleApplied(key) {
 }
 
 /* ---------- prep progress ---------- */
+function normProg(o) {
+  o = o || {};
+  return { done: o.done || {}, probs: o.probs || {}, grade: o.grade || {}, redo: o.redo || {}, updatedAt: o.updatedAt || "" };
+}
 function loadProg() {
-  try { return JSON.parse(localStorage.getItem(PROG_KEY)) || { done: {}, probs: {}, updatedAt: "" }; }
-  catch { return { done: {}, probs: {}, updatedAt: "" }; }
+  try { return normProg(JSON.parse(localStorage.getItem(PROG_KEY))); }
+  catch { return normProg(); }
 }
 let pushTimer = null;
 function saveProg() {
@@ -239,10 +243,36 @@ function setDone(id, v) { if (v) PROG.done[id] = 1; else delete PROG.done[id]; }
 function toggleStep(id) { setDone(id, !isDone(id)); saveProg(); refreshMap(); }
 function toggleProb(id, i) {
   const s = stepById(id), k = `${id}:${i}`;
-  if (PROG.probs[k]) delete PROG.probs[k]; else PROG.probs[k] = 1;
+  if (PROG.probs[k]) { delete PROG.probs[k]; delete PROG.grade[k]; } else PROG.probs[k] = 1;
   setDone(id, s.problems.every((_, n) => PROG.probs[`${id}:${n}`]));
   saveProg(); refreshMap();
 }
+const GRADES = [["clean", "Clean"], ["shaky", "Shaky"], ["missed", "Missed"]];
+function setGrade(id, i, g) {
+  const s = stepById(id), k = `${id}:${i}`;
+  if (PROG.grade[k] === g) delete PROG.grade[k];
+  else { PROG.grade[k] = g; PROG.probs[k] = 1; }
+  setDone(id, s.problems.every((_, n) => PROG.probs[`${id}:${n}`]));
+  saveProg(); refreshMap();
+}
+function probUrl(s, p) {
+  const v = (s.plinks || {})[p];
+  if (!v) return "";
+  return /^https?:/.test(v) ? v : `https://neetcode.io/problems/${v}/question`;
+}
+function redoItems(rs) {
+  const out = [];
+  for (const sid of rs.redoFrom || []) {
+    const src = stepById(sid);
+    if (!src || !src.problems) continue;
+    src.problems.forEach((p, i) => {
+      const g = PROG.grade[`${sid}:${i}`];
+      if (g === "shaky" || g === "missed") out.push({ rk: `${rs.id}|${sid}:${i}`, p, g, url: probUrl(src, p) });
+    });
+  }
+  return out;
+}
+const redoDone = (items) => items.filter((x) => PROG.redo[x.rk]).length;
 
 /* ---------- prep map ---------- */
 let mapBuilt = false;
@@ -351,7 +381,8 @@ function refreshMap() {
     node.className = `node ${s.type === "gate" ? "boss" : ""} ${s.optional ? "opt" : ""} ${done ? "done" : ""} ${nextStep && nextStep.id === s.id ? "next" : ""}`;
     node.textContent = done ? "✓" : node.dataset.n;
     lbl.classList.toggle("done", done);
-    const cnt = s.problems && s.type !== "apply" ? `${probCount(s)}/${s.problems.length}` : "";
+    let cnt = s.problems && s.type !== "apply" ? `${probCount(s)}/${s.problems.length}` : "";
+    if (s.redoFrom) { const ri = redoItems(s); cnt = ri.length ? `${redoDone(ri)}/${ri.length}` : ""; }
     $(".s", lbl).innerHTML = `<span>${esc(s.src)}${s.optional ? " · optional" : ""}</span>${cnt ? `<b>${cnt}</b>` : ""}`;
   });
   ROAD.zones.forEach((z) => {
@@ -407,15 +438,19 @@ function openSheet(id) {
   const s = stepById(id);
   if (!s) return;
   const done = isDone(id);
-  const probUrl = (p) => {
-    const v = (s.plinks || {})[p];
-    if (!v) return "";
-    return /^https?:/.test(v) ? v : `https://neetcode.io/problems/${v}/question`;
-  };
-  const probs = (s.problems || []).map((p, i) => {
-    const u = probUrl(p);
-    return `<li><label><input type="checkbox" data-p="${i}" ${PROG.probs[`${id}:${i}`] ? "checked" : ""}>${esc(p)}</label>${u ? `<a class="pk" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(p)}">↗</a>` : ""}</li>`;
+  const graded = !!(s.plinks && Object.keys(s.plinks).length);
+  const openA = (u, p) => u ? `<a class="pk" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(p)}">↗</a>` : "";
+  let probs = (s.problems || []).map((p, i) => {
+    const k = `${id}:${i}`, g = PROG.grade[k] || "";
+    const pills = graded ? `<div class="gr">${GRADES.map(([v, t]) => `<button type="button" class="gb ${v}${g === v ? " on" : ""}" data-gp="${i}" data-g="${v}">${t}</button>`).join("")}</div>` : "";
+    return `<li><div class="r1"><label><input type="checkbox" data-p="${i}" ${PROG.probs[k] ? "checked" : ""}>${esc(p)}</label>${openA(probUrl(s, p), p)}</div>${pills}</li>`;
   }).join("");
+  if (s.redoFrom) {
+    const items = redoItems(s);
+    probs = items.length
+      ? items.map((x) => `<li><div class="r1"><label><input type="checkbox" data-r="${esc(x.rk)}" ${PROG.redo[x.rk] ? "checked" : ""}>${esc(x.p)}<span class="bd ${x.g}">${x.g === "missed" ? "Missed" : "Shaky"}</span></label>${openA(x.url, x.p)}</div></li>`).join("")
+      : `<li class="empty">Nothing here yet. Mark problems Shaky or Missed in the earlier steps and they show up in this list.</li>`;
+  }
   $("#sheetRoot").innerHTML = `
     <div id="sheetBg"></div>
     <div id="sheet" role="dialog">
@@ -434,13 +469,27 @@ function openSheet(id) {
   $("#sheetBg").onclick = closeSheet;
   $("#doneBtn").onclick = () => {
     if (s.problems && !done) s.problems.forEach((_, i) => { PROG.probs[`${id}:${i}`] = 1; });
-    if (s.problems && done) s.problems.forEach((_, i) => { delete PROG.probs[`${id}:${i}`]; });
+    if (s.problems && done) s.problems.forEach((_, i) => { delete PROG.probs[`${id}:${i}`]; delete PROG.grade[`${id}:${i}`]; });
     toggleStep(id);
     closeSheet();
   };
+  const syncBtn = () => { $("#doneBtn").textContent = isDone(id) ? "Mark not done" : "Mark complete ✓"; };
   $$("#sheet input[data-p]").forEach((c) => c.onchange = () => {
     toggleProb(id, +c.dataset.p);
-    $("#doneBtn").textContent = isDone(id) ? "Mark not done" : "Mark complete ✓";
+    $$(`#sheet .gb[data-gp="${c.dataset.p}"]`).forEach((b) => b.classList.toggle("on", !!c.checked && PROG.grade[`${id}:${c.dataset.p}`] === b.dataset.g));
+    syncBtn();
+  });
+  $$("#sheet .gb").forEach((b) => b.onclick = () => {
+    const i = +b.dataset.gp;
+    setGrade(id, i, b.dataset.g);
+    $$(`#sheet .gb[data-gp="${i}"]`).forEach((x) => x.classList.toggle("on", PROG.grade[`${id}:${i}`] === x.dataset.g));
+    const box = $(`#sheet input[data-p="${i}"]`);
+    if (box) box.checked = !!PROG.probs[`${id}:${i}`];
+    syncBtn();
+  });
+  $$("#sheet input[data-r]").forEach((c) => c.onchange = () => {
+    if (c.checked) PROG.redo[c.dataset.r] = 1; else delete PROG.redo[c.dataset.r];
+    saveProg(); refreshMap();
   });
 }
 function closeSheet() { $("#sheetRoot").innerHTML = ""; }
@@ -501,7 +550,7 @@ async function syncAll() {
   statusMap = st;
   const remoteNewer = (pr.updatedAt || "") > (PROG.updatedAt || "");
   if (remoteNewer) {
-    PROG = { done: pr.done || {}, probs: pr.probs || {}, updatedAt: pr.updatedAt };
+    PROG = normProg(pr);
     localStorage.setItem(PROG_KEY, JSON.stringify(PROG));
   } else if ((PROG.updatedAt || "") > (pr.updatedAt || "")) {
     try { await pushProgress(PROG); } catch (e) { console.error(e); }
