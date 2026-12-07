@@ -250,7 +250,7 @@ function toggleProb(id, i) {
 const GRADES = [["clean", "Clean"], ["shaky", "Shaky"], ["missed", "Missed"]];
 function setGrade(id, i, g) {
   const s = stepById(id), k = `${id}:${i}`;
-  if (PROG.grade[k] === g) delete PROG.grade[k];
+  if (PROG.grade[k] === g) { delete PROG.grade[k]; delete PROG.probs[k]; }
   else { PROG.grade[k] = g; PROG.probs[k] = 1; }
   setDone(id, s.problems.every((_, n) => PROG.probs[`${id}:${n}`]));
   saveProg(); refreshMap();
