@@ -241,10 +241,12 @@ const probCount = (s) => (s.problems || []).filter((_, i) => PROG.probs[`${s.id}
 
 function setDone(id, v) { if (v) PROG.done[id] = 1; else delete PROG.done[id]; }
 function toggleStep(id) { setDone(id, !isDone(id)); saveProg(); refreshMap(); }
+const isGraded = (s) => !!(s.plinks && Object.keys(s.plinks).length);
+const stepComplete = (s) => s.problems.every((_, n) => isGraded(s) ? PROG.grade[`${s.id}:${n}`] : PROG.probs[`${s.id}:${n}`]);
 function toggleProb(id, i) {
   const s = stepById(id), k = `${id}:${i}`;
   if (PROG.probs[k]) { delete PROG.probs[k]; delete PROG.grade[k]; } else PROG.probs[k] = 1;
-  setDone(id, s.problems.every((_, n) => PROG.probs[`${id}:${n}`]));
+  setDone(id, stepComplete(s));
   saveProg(); refreshMap();
 }
 const GRADES = [["clean", "Clean"], ["shaky", "Shaky"], ["missed", "Missed"]];
@@ -252,7 +254,7 @@ function setGrade(id, i, g) {
   const s = stepById(id), k = `${id}:${i}`;
   if (PROG.grade[k] === g) { delete PROG.grade[k]; delete PROG.probs[k]; }
   else { PROG.grade[k] = g; PROG.probs[k] = 1; }
-  setDone(id, s.problems.every((_, n) => PROG.probs[`${id}:${n}`]));
+  setDone(id, stepComplete(s));
   saveProg(); refreshMap();
 }
 function probUrl(s, p) {
@@ -438,12 +440,15 @@ function openSheet(id) {
   const s = stepById(id);
   if (!s) return;
   const done = isDone(id);
-  const graded = !!(s.plinks && Object.keys(s.plinks).length);
+  const graded = isGraded(s);
   const openA = (u, p) => u ? `<a class="pk" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(p)}">↗</a>` : "";
   let probs = (s.problems || []).map((p, i) => {
     const k = `${id}:${i}`, g = PROG.grade[k] || "";
     const pills = graded ? `<div class="gr">${GRADES.map(([v, t]) => `<button type="button" class="gb ${v}${g === v ? " on" : ""}" data-gp="${i}" data-g="${v}">${t}</button>`).join("")}</div>` : "";
-    return `<li><div class="r1"><label><input type="checkbox" data-p="${i}" ${PROG.probs[k] ? "checked" : ""}>${esc(p)}</label>${openA(probUrl(s, p), p)}</div>${pills}</li>`;
+    const lead = graded
+      ? `<span class="st ${g || (PROG.probs[k] ? "legacy" : "")}" data-st="${i}">${g || PROG.probs[k] ? "✓" : ""}</span>`
+      : `<input type="checkbox" data-p="${i}" ${PROG.probs[k] ? "checked" : ""}>`;
+    return `<li><div class="r1"><label${graded ? ' class="ro"' : ""}>${lead}${esc(p)}</label>${openA(probUrl(s, p), p)}</div>${pills}</li>`;
   }).join("");
   if (s.redoFrom) {
     const items = redoItems(s);
@@ -463,17 +468,30 @@ function openSheet(id) {
       <div class="row">
         ${s.link ? `<a class="btn g" href="${esc(s.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}
         ${s.notes ? `<a class="btn g" href="${esc(s.notes)}" target="_blank" rel="noopener">My notes ↗</a>` : ""}
-        <button class="btn p" id="doneBtn">${done ? "Mark not done" : "Mark complete ✓"}</button>
+        <button class="btn p" id="doneBtn"></button>
       </div>
     </div>`;
   $("#sheetBg").onclick = closeSheet;
   $("#doneBtn").onclick = () => {
-    if (s.problems && !done) s.problems.forEach((_, i) => { PROG.probs[`${id}:${i}`] = 1; });
-    if (s.problems && done) s.problems.forEach((_, i) => { delete PROG.probs[`${id}:${i}`]; delete PROG.grade[`${id}:${i}`]; });
+    const d = isDone(id);
+    if (graded && !d) return;
+    if (s.problems && !d) s.problems.forEach((_, i) => { PROG.probs[`${id}:${i}`] = 1; });
+    if (s.problems && d) s.problems.forEach((_, i) => { delete PROG.probs[`${id}:${i}`]; delete PROG.grade[`${id}:${i}`]; });
     toggleStep(id);
     closeSheet();
   };
-  const syncBtn = () => { $("#doneBtn").textContent = isDone(id) ? "Mark not done" : "Mark complete ✓"; };
+  const syncBtn = () => {
+    const b = $("#doneBtn"), d = isDone(id);
+    b.disabled = graded && !d;
+    b.textContent = graded ? (d ? "Reset grades" : "Grade every problem to finish") : (d ? "Mark not done" : "Mark complete ✓");
+  };
+  syncBtn();
+  const paintSt = (i) => {
+    const k = `${id}:${i}`, g = PROG.grade[k] || "", el = $(`#sheet .st[data-st="${i}"]`);
+    if (!el) return;
+    el.className = `st ${g || (PROG.probs[k] ? "legacy" : "")}`;
+    el.textContent = g || PROG.probs[k] ? "✓" : "";
+  };
   $$("#sheet input[data-p]").forEach((c) => c.onchange = () => {
     toggleProb(id, +c.dataset.p);
     $$(`#sheet .gb[data-gp="${c.dataset.p}"]`).forEach((b) => b.classList.toggle("on", !!c.checked && PROG.grade[`${id}:${c.dataset.p}`] === b.dataset.g));
@@ -485,6 +503,7 @@ function openSheet(id) {
     $$(`#sheet .gb[data-gp="${i}"]`).forEach((x) => x.classList.toggle("on", PROG.grade[`${id}:${i}`] === x.dataset.g));
     const box = $(`#sheet input[data-p="${i}"]`);
     if (box) box.checked = !!PROG.probs[`${id}:${i}`];
+    paintSt(i);
     syncBtn();
   });
   $$("#sheet input[data-r]").forEach((c) => c.onchange = () => {
