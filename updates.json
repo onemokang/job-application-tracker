@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-08T22:02Z",
+      "date": "2026-12-08",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "new",
+          "text": "Coinbase: +2 new roles (e.g. Sr SWE (Institutional, Financing))"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07T23:59Z",
       "date": "2026-12-07",
       "source": "robot",
@@ -226,17 +237,6 @@
         {
           "k": "new",
           "text": "Mock: Example Co. posted a new Software Engineer role (not real)."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16T00:10Z",
-      "date": "2026-11-16",
-      "source": "site",
-      "bullets": [
-        {
-          "k": "site",
-          "text": "Removed the bouncing pink dots from the map."
         }
       ]
     }
