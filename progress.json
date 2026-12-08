@@ -25,11 +25,13 @@
     "dsa-a:7": 1,
     "dsa-h:0": 1,
     "dsa-h:1": 1,
-    "b-arr:0": 1
+    "b-arr:0": 1,
+    "b-arr:1": 1
   },
   "grade": {
-    "b-arr:0": "clean"
+    "b-arr:0": "clean",
+    "b-arr:1": "shaky"
   },
   "redo": {},
-  "updatedAt": "2026-12-07T05:34:23.612Z"
+  "updatedAt": "2026-12-08T01:38:39.717Z"
 }
