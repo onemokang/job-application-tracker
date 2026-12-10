@@ -68,7 +68,7 @@
         "payMin": 186065,
         "payMax": 218900,
         "payLabel": "$186K–$219K",
-        "checked": "2026-12-09"
+        "checked": "2026-12-10"
       }
     },
     {
@@ -118,7 +118,7 @@
         "payMin": null,
         "payMax": null,
         "payLabel": null,
-        "checked": "2026-12-09"
+        "checked": "2026-12-10"
       }
     },
     {
@@ -168,7 +168,7 @@
         "payMin": 320000,
         "payMax": 320000,
         "payLabel": "$320K",
-        "checked": "2026-12-09"
+        "checked": "2026-12-10"
       }
     },
     {
@@ -238,7 +238,7 @@
         "payMin": 192000,
         "payMax": 240000,
         "payLabel": "$192K–$240K",
-        "checked": "2026-12-09"
+        "checked": "2026-12-10"
       }
     },
     {
@@ -268,7 +268,7 @@
         "payMin": 159800,
         "payMax": 235000,
         "payLabel": "$160K–$235K",
-        "checked": "2026-12-09"
+        "checked": "2026-12-10"
       }
     },
     {
@@ -338,19 +338,19 @@
         "payMin": 204000,
         "payMax": 280000,
         "payLabel": "$204K–$280K",
-        "checked": "2026-12-09"
+        "checked": "2026-12-10"
       }
     },
     {
       "rank": 3,
       "style": "mixed",
       "company": "Snowflake",
-      "role": "Senior Software Engineer - Billing Platform",
-      "location": "Bellevue · Menlo Park",
+      "role": "Senior Software Engineer - Identity & Access Management",
+      "location": "Bellevue",
       "workMode": "Remote-friendly",
       "comp": "$200K–$288K",
       "why": "Confirmed dual-track: 1 classic LeetCode round + 1 AI-allowed round, same loop",
-      "link": "https://jobs.ashbyhq.com/snowflake/e47d5736-b86b-4c10-a487-4cc3a012096e",
+      "link": "https://jobs.ashbyhq.com/snowflake/ed704306-6585-4a76-ba8c-d23565ae6b9c",
       "notes": "Search careers page by 'Software Engineer'",
       "styleNote": "Candidates explicitly report one classic LeetCode round AND a separate AI-allowed round in the same loop.",
       "tc": {
@@ -361,14 +361,14 @@
       "floor": "ok",
       "styleChecked": "2026-11-08",
       "live": {
-        "id": "e47d5736-b86b-4c10-a487-4cc3a012096e",
-        "title": "Senior Software Engineer - Billing Platform",
-        "url": "https://jobs.ashbyhq.com/snowflake/e47d5736-b86b-4c10-a487-4cc3a012096e",
+        "id": "ed704306-6585-4a76-ba8c-d23565ae6b9c",
+        "title": "Senior Software Engineer - Identity & Access Management",
+        "url": "https://jobs.ashbyhq.com/snowflake/ed704306-6585-4a76-ba8c-d23565ae6b9c",
         "ats": "ashby",
         "payMin": 200000,
         "payMax": 287500,
         "payLabel": "$200K–$288K",
-        "checked": "2026-12-09"
+        "checked": "2026-12-10"
       }
     }
   ],
@@ -486,6 +486,7 @@
       "5174743008",
       "5389305008",
       "5421263008",
+      "5422684008",
       "5440427008",
       "5487188008"
     ],
@@ -533,11 +534,10 @@
       "d699971b-0c25-48e4-8733-7e8bd2328536",
       "d93c772a-47c9-441b-a6eb-1c7f51cf1bbc",
       "db1375f0-ea5d-404a-b640-259f94dbc995",
-      "e47d5736-b86b-4c10-a487-4cc3a012096e",
       "e56587dc-dc46-43e5-a93e-94d479fdb754",
       "ed704306-6585-4a76-ba8c-d23565ae6b9c"
     ]
   },
-  "lastUpdated": "2026-12-10T01:04:20.082518+00:00",
-  "checkedAt": "2026-12-10T01:04:20.082518+00:00"
+  "lastUpdated": "2026-12-10T10:47:26.876663+00:00",
+  "checkedAt": "2026-12-10T10:47:26.876663+00:00"
 }

@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "id": "2026-12-10T10:47Z",
+      "date": "2026-12-10",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "new",
+          "text": "Anthropic: +1 new role (e.g. Sr + SWE, Search)"
+        },
+        {
+          "k": "link",
+          "text": "Snowflake: posting closed → Sr SWE - Identity & Access Management, Bellevue"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10T05:45Z",
       "date": "2026-12-09",
       "source": "site",
@@ -226,62 +241,6 @@
         {
           "k": "new",
           "text": "Anthropic: +1 new role (e.g. SWE, Datacenter Server Lifecycle)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16T20:39Z",
-      "date": "2026-11-16",
-      "source": "robot",
-      "bullets": [
-        {
-          "k": "new",
-          "text": "Coinbase: +1 new role (e.g. Sr SWE, TRUST Network)"
-        },
-        {
-          "k": "new",
-          "text": "Anthropic: +1 new role (e.g. SWE, Education)"
-        },
-        {
-          "k": "new",
-          "text": "Snowflake: +1 new role (e.g. Sr SWE - Elastic Global Services)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16T02:00Z",
-      "date": "2026-11-15",
-      "source": "site",
-      "bullets": [
-        {
-          "k": "site",
-          "text": "Each step's \"My notes\" link now opens its own file, no more shared pages."
-        },
-        {
-          "k": "site",
-          "text": "Steps now say how much to do (watch all, skim, or do every problem)."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16T01:30Z",
-      "date": "2026-11-15",
-      "source": "site",
-      "bullets": [
-        {
-          "k": "site",
-          "text": "Each step's \"My notes\" link now opens the exact section for that lesson or chapter."
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16T01:00Z",
-      "date": "2026-11-15",
-      "source": "site",
-      "bullets": [
-        {
-          "k": "site",
-          "text": "Notes repo cleaned up. Prep map links now point to Reference.md."
         }
       ]
     }
