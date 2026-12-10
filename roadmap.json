@@ -1,20 +1,21 @@
 {
-  "researchDate": "2026-11-15",
+  "researchDate": "2026-12-09",
   "start": "2026-11-16",
-  "pace": "≈ 3 h/day to Jan 3 · ≈ 2 h/day Jan 4–31 · lighter in Feb",
+  "pace": "≈ 2–3 h/day · about 7 problems a week · light days are OK in holiday weeks",
   "verdict": [
-    "Applying from Feb 1 is realistic, even for Google, Meta, Apple, Amazon.",
-    "11 weeks = 8 h of DSA lessons + Blind 75 + 24 more mediums + 6 AI problems + 5 mocks.",
+    "Applying from Mar 11 is realistic. Big names go last, after you have real loops behind you.",
+    "Re-cut Dec 9: every lesson comes right before the problems that use it. Tricky problems sit in two Stretch weeks.",
+    "10 weeks of Blind 75 at about 7 problems a week, then AI rounds, OOD, mocks and two tests.",
     "Apply to AI-friendly companies first. Use them as live practice.",
-    "Offers likely Mar–May. Rejections are normal. Don't quit before a signed offer.",
-    "Two tests (Jan 3, Jan 31) decide go or delay."
+    "Offers likely Apr–Jun. Rejections are normal. Don't quit before a signed offer.",
+    "Two tests (Feb 17, Mar 10) decide go or delay."
   ],
   "skip": [
     "NeetCode: Python for Beginners (stop at 21/82)",
     "NeetCode: Advanced Algorithms",
     "NeetCode: both System Design courses (Alex Xu covers it)",
     "NeetCode: Python OOP, SQL, Full Stack, OOD Patterns, JS, MongoDB, YouTube clone",
-    "DDIA before Jan 18 (optional)"
+    "DDIA before Feb 25 (optional)"
   ],
   "zones": [
     {
@@ -106,8 +107,9 @@
       "name": "Blind 75 · Foothills",
       "theme": "hills",
       "start": "2026-11-23",
-      "end": "2026-11-29",
-      "goal": "15 problems. Try 15 min, then watch the video, then retype.",
+      "end": "2026-12-16",
+      "goal": "Arrays, Hashing, Two Pointers, Sliding Window, Stack. Try 15 min, then watch the video, then retype.",
+      "diff": 1,
       "steps": [
         {
           "id": "fw",
@@ -160,20 +162,14 @@
             "Valid Anagram",
             "Two Sum",
             "Group Anagrams",
-            "Top K Frequent Elements",
-            "Encode and Decode Strings",
-            "Product of Array Except Self",
-            "Longest Consecutive Sequence"
+            "Top K Frequent Elements"
           ],
           "plinks": {
             "Contains Duplicate": "duplicate-integer",
             "Valid Anagram": "is-anagram",
             "Two Sum": "two-integer-sum",
             "Group Anagrams": "anagram-groups",
-            "Top K Frequent Elements": "top-k-elements-in-list",
-            "Encode and Decode Strings": "string-encode-and-decode",
-            "Product of Array Except Self": "products-of-array-discluding-self",
-            "Longest Consecutive Sequence": "longest-consecutive-sequence"
+            "Top K Frequent Elements": "top-k-elements-in-list"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/01%20-%20Arrays%20%26%20Hashing.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
@@ -186,13 +182,13 @@
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
             "Valid Palindrome",
-            "3Sum",
-            "Container With Most Water"
+            "Container With Most Water",
+            "3Sum"
           ],
           "plinks": {
             "Valid Palindrome": "is-palindrome",
-            "3Sum": "three-integer-sum",
-            "Container With Most Water": "max-water-container"
+            "Container With Most Water": "max-water-container",
+            "3Sum": "three-integer-sum"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/02%20-%20Two%20Pointers.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
@@ -206,16 +202,29 @@
           "problems": [
             "Best Time to Buy and Sell Stock",
             "Longest Substring Without Repeating Characters",
-            "Longest Repeating Character Replacement",
-            "Minimum Window Substring"
+            "Longest Repeating Character Replacement"
           ],
           "plinks": {
             "Best Time to Buy and Sell Stock": "buy-and-sell-crypto",
             "Longest Substring Without Repeating Characters": "longest-substring-without-duplicates",
-            "Longest Repeating Character Replacement": "longest-repeating-substring-with-replacement",
-            "Minimum Window Substring": "minimum-window-with-characters"
+            "Longest Repeating Character Replacement": "longest-repeating-substring-with-replacement"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/03%20-%20Sliding%20Window.md",
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+        },
+        {
+          "id": "b-stk",
+          "type": "problems",
+          "src": "NeetCode · Blind 75",
+          "title": "Stack",
+          "link": "https://neetcode.io/practice/practice/blind75",
+          "problems": [
+            "Valid Parentheses"
+          ],
+          "plinks": {
+            "Valid Parentheses": "validate-parentheses"
+          },
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/04%20-%20Stack%20%2B%20Binary%20Search.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
@@ -228,58 +237,44 @@
           "redoFrom": [
             "b-arr",
             "b-two",
-            "b-win"
+            "b-win",
+            "b-stk"
           ],
           "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
-      ],
-      "diff": 1
+      ]
     },
     {
       "id": "z3",
       "name": "Blind 75 · Pine Forest",
       "theme": "forest",
-      "start": "2026-11-30",
-      "end": "2026-12-06",
-      "goal": "14 problems. Pointers and recursion start here.",
+      "start": "2026-12-17",
+      "end": "2026-12-23",
+      "goal": "Linked List and Binary Search: 7 problems. The recursion lessons get you ready for trees.",
+      "diff": 2,
       "steps": [
         {
-          "id": "l-sort",
-          "type": "lesson",
-          "src": "NeetCode · Lesson",
-          "title": "Sorting Algorithms Cheat Sheet",
-          "link": "https://neetcode.io/courses",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/08%20-%20Sorting%20Algorithms%20Cheat%20Sheet.md",
-          "how": "Read it once, then keep it open as a reference. Don't memorize it."
-        },
-        {
-          "id": "dsa-b",
-          "type": "course",
-          "src": "NeetCode · Beginner DSA course",
-          "title": "Lessons 8–9: Recursion",
+          "id": "b-ll",
+          "type": "problems",
+          "src": "NeetCode · Blind 75",
+          "title": "Linked List",
+          "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
-            "8. Factorial",
-            "9. Fibonacci Sequence"
+            "Reverse Linked List",
+            "Merge Two Sorted Lists",
+            "Linked List Cycle",
+            "Reorder List",
+            "Remove Nth Node From End of List"
           ],
-          "link": "https://neetcode.io/courses",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/06%20-%20Lessons%208-9%20-%20Recursion.md",
-          "how": "Watch every lesson in this group, in order. Skip none."
-        },
-        {
-          "id": "dsa-s",
-          "type": "course",
-          "src": "NeetCode · Beginner DSA course",
-          "title": "Lessons 10–13: Sorting",
-          "problems": [
-            "10. Insertion Sort",
-            "11. Merge Sort",
-            "12. Quick Sort",
-            "13. Bucket Sort"
-          ],
-          "link": "https://neetcode.io/courses",
-          "optional": true,
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/07%20-%20Lessons%2010-13%20-%20Sorting%20%28optional%29.md",
-          "how": "Optional. Watch every lesson in this group, in order. Skip none."
+          "plinks": {
+            "Reverse Linked List": "reverse-a-linked-list",
+            "Merge Two Sorted Lists": "merge-two-sorted-linked-lists",
+            "Linked List Cycle": "linked-list-cycle-detection",
+            "Reorder List": "reorder-linked-list",
+            "Remove Nth Node From End of List": "remove-node-from-end-of-linked-list"
+          },
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/05%20-%20Linked%20List.md",
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
           "id": "dsa-c",
@@ -295,18 +290,16 @@
           "how": "Watch every lesson in this group, in order. Skip none."
         },
         {
-          "id": "b-stk",
+          "id": "b-bs",
           "type": "problems",
           "src": "NeetCode · Blind 75",
-          "title": "Stack + Binary Search",
+          "title": "Binary Search",
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
-            "Valid Parentheses",
             "Find Minimum in Rotated Sorted Array",
             "Search in Rotated Sorted Array"
           ],
           "plinks": {
-            "Valid Parentheses": "validate-parentheses",
             "Find Minimum in Rotated Sorted Array": "find-minimum-in-rotated-sorted-array",
             "Search in Rotated Sorted Array": "find-target-in-rotated-sorted-array"
           },
@@ -314,30 +307,50 @@
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
-          "id": "b-ll",
-          "type": "problems",
-          "src": "NeetCode · Blind 75",
-          "title": "Linked List",
-          "link": "https://neetcode.io/practice/practice/blind75",
+          "id": "dsa-b",
+          "type": "course",
+          "src": "NeetCode · Beginner DSA course",
+          "title": "Lessons 8–9: Recursion",
           "problems": [
-            "Reverse Linked List",
-            "Merge Two Sorted Lists",
-            "Linked List Cycle",
-            "Reorder List",
-            "Remove Nth Node From End of List",
-            "Merge k Sorted Lists"
+            "8. Factorial",
+            "9. Fibonacci Sequence"
           ],
-          "plinks": {
-            "Reverse Linked List": "reverse-a-linked-list",
-            "Merge Two Sorted Lists": "merge-two-sorted-linked-lists",
-            "Linked List Cycle": "linked-list-cycle-detection",
-            "Reorder List": "reorder-linked-list",
-            "Remove Nth Node From End of List": "remove-node-from-end-of-linked-list",
-            "Merge k Sorted Lists": "merge-k-sorted-linked-lists"
-          },
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/05%20-%20Linked%20List.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "link": "https://neetcode.io/courses",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/06%20-%20Lessons%208-9%20-%20Recursion.md",
+          "how": "Watch every lesson in this group, in order. Skip none."
         },
+        {
+          "id": "l-20",
+          "type": "lesson",
+          "src": "NeetCode · Lesson",
+          "title": "20 Must-Know System Design Concepts",
+          "link": "https://neetcode.io/courses",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/01%20-%2020%20Must-Know%20System%20Design%20Concepts.md",
+          "how": "Watch or read all of it once. Don't try to memorize it."
+        },
+        {
+          "id": "r-3",
+          "type": "redo",
+          "src": "Self",
+          "title": "Redo every miss from an empty file",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-ll",
+            "b-bs"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
+        }
+      ]
+    },
+    {
+      "id": "z4",
+      "name": "Trees",
+      "theme": "lake",
+      "start": "2026-12-24",
+      "end": "2026-12-30",
+      "goal": "Tree lessons, then 8 problems. Holiday week: light days are OK.",
+      "diff": 2,
+      "steps": [
         {
           "id": "dsa-d",
           "type": "course",
@@ -379,30 +392,6 @@
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
-          "id": "r-3",
-          "type": "redo",
-          "src": "Self",
-          "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
-          "redoFrom": [
-            "b-stk",
-            "b-ll",
-            "b-tr1"
-          ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
-        }
-      ],
-      "diff": 2
-    },
-    {
-      "id": "z4",
-      "name": "Trees, Tries + System Design",
-      "theme": "lake",
-      "start": "2026-12-07",
-      "end": "2026-12-13",
-      "goal": "6 + 6 problems, then start the system design book",
-      "steps": [
-        {
           "id": "b-tr2",
           "type": "problems",
           "src": "NeetCode · Blind 75",
@@ -411,22 +400,135 @@
           "problems": [
             "Binary Tree Level Order Traversal",
             "Validate Binary Search Tree",
-            "Kth Smallest Element in a BST",
+            "Kth Smallest Element in a BST"
+          ],
+          "plinks": {
+            "Binary Tree Level Order Traversal": "level-order-traversal-of-binary-tree",
+            "Validate Binary Search Tree": "valid-binary-search-tree",
+            "Kth Smallest Element in a BST": "kth-smallest-integer-in-bst"
+          },
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/07%20-%20Trees%2C%20part%202.md",
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+        },
+        {
+          "id": "xu-1",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 1 · Scale From Zero To Millions Of Users",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/02%20-%20Ch%201%20-%20Scale%20From%20Zero%20To%20Millions%20Of%20Users.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "xu-2",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 2 · Back-of-the-envelope Estimation",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/03%20-%20Ch%202%20-%20Back-of-the-envelope%20Estimation.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "r-4",
+          "type": "redo",
+          "src": "Self",
+          "title": "Redo every miss from an empty file",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-tr1",
+            "b-tr2"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
+        }
+      ]
+    },
+    {
+      "id": "z5",
+      "name": "Stretch I · The Tricky Ones",
+      "theme": "volcano",
+      "start": "2026-12-31",
+      "end": "2027-01-06",
+      "goal": "7 tricky problems from earlier topics. Missing these is expected. Try 15 min, watch the solution, retype.",
+      "diff": 3,
+      "steps": [
+        {
+          "id": "b-sa",
+          "type": "problems",
+          "src": "NeetCode · Blind 75",
+          "title": "Stretch: tricky arrays and strings",
+          "link": "https://neetcode.io/practice/practice/blind75",
+          "problems": [
+            "Encode and Decode Strings",
+            "Product of Array Except Self",
+            "Longest Consecutive Sequence",
+            "Minimum Window Substring"
+          ],
+          "plinks": {
+            "Encode and Decode Strings": "string-encode-and-decode",
+            "Product of Array Except Self": "products-of-array-discluding-self",
+            "Longest Consecutive Sequence": "longest-consecutive-sequence",
+            "Minimum Window Substring": "minimum-window-with-characters"
+          },
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/01%20-%20Arrays%20%26%20Hashing.md",
+          "how": "These use a trick the lectures don't teach. Try 15 min alone, then watch the solution, then retype it. Missed is expected. Grade it honestly and the redo step brings it back.",
+          "note": "Minimum Window Substring is here too. Its notes are in the Sliding Window file."
+        },
+        {
+          "id": "b-trh",
+          "type": "problems",
+          "src": "NeetCode · Blind 75",
+          "title": "Stretch: hard trees",
+          "link": "https://neetcode.io/practice/practice/blind75",
+          "problems": [
             "Construct Binary Tree from Preorder and Inorder Traversal",
             "Binary Tree Maximum Path Sum",
             "Serialize and Deserialize Binary Tree"
           ],
           "plinks": {
-            "Binary Tree Level Order Traversal": "level-order-traversal-of-binary-tree",
-            "Validate Binary Search Tree": "valid-binary-search-tree",
-            "Kth Smallest Element in a BST": "kth-smallest-integer-in-bst",
             "Construct Binary Tree from Preorder and Inorder Traversal": "binary-tree-from-preorder-and-inorder-traversal",
             "Binary Tree Maximum Path Sum": "binary-tree-maximum-path-sum",
             "Serialize and Deserialize Binary Tree": "serialize-and-deserialize-binary-tree"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/07%20-%20Trees%2C%20part%202.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "how": "These use a trick the lectures don't teach. Try 15 min alone, then watch the solution, then retype it. Missed is expected. Grade it honestly and the redo step brings it back."
         },
+        {
+          "id": "xu-3",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 3 · A Framework For System Design Interviews",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/04%20-%20Ch%203%20-%20A%20Framework%20For%20System%20Design%20Interviews.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "xu-4",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 4 · Design A Rate Limiter",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/05%20-%20Ch%204%20-%20Design%20A%20Rate%20Limiter.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "r-5",
+          "type": "redo",
+          "src": "Self",
+          "title": "Redo every miss from an empty file",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-sa",
+            "b-trh"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
+        }
+      ]
+    },
+    {
+      "id": "z6",
+      "name": "Backtracking, Heap + Tries",
+      "theme": "storm",
+      "start": "2027-01-07",
+      "end": "2027-01-13",
+      "goal": "Lessons first, then 3 core problems, then 4 stretch problems on Tries and heaps.",
+      "diff": 3,
+      "steps": [
         {
           "id": "dsa-e",
           "type": "course",
@@ -446,82 +548,82 @@
           "id": "b-bt",
           "type": "problems",
           "src": "NeetCode · Blind 75",
-          "title": "Backtracking, Tries, Heap",
+          "title": "Backtracking + Heap",
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
             "Combination Sum",
             "Word Search",
+            "Merge k Sorted Lists"
+          ],
+          "plinks": {
+            "Combination Sum": "combination-target-sum",
+            "Word Search": "search-for-word",
+            "Merge k Sorted Lists": "merge-k-sorted-linked-lists"
+          },
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/08%20-%20Backtracking%2C%20Tries%2C%20Heap.md",
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "note": "Merge k Sorted Lists uses a heap. Its notes are in the Linked List file."
+        },
+        {
+          "id": "b-trie",
+          "type": "problems",
+          "src": "NeetCode · Blind 75",
+          "title": "Stretch: Tries and heaps",
+          "link": "https://neetcode.io/practice/practice/blind75",
+          "problems": [
             "Implement Trie (Prefix Tree)",
             "Design Add and Search Words Data Structure",
             "Word Search II",
             "Find Median from Data Stream"
           ],
           "plinks": {
-            "Combination Sum": "combination-target-sum",
-            "Word Search": "search-for-word",
             "Implement Trie (Prefix Tree)": "implement-prefix-tree",
             "Design Add and Search Words Data Structure": "design-word-search-data-structure",
             "Word Search II": "search-for-word-ii",
             "Find Median from Data Stream": "find-median-in-a-data-stream"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/08%20-%20Backtracking%2C%20Tries%2C%20Heap.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "how": "These use a trick the lectures don't teach. Try 15 min alone, then watch the solution, then retype it. Missed is expected. Grade it honestly and the redo step brings it back.",
+          "note": "Tries aren't in the lessons you're taking. Watch the NeetCode Trie explanation first, then try."
         },
         {
-          "id": "l-20",
-          "type": "lesson",
-          "src": "NeetCode · Lesson",
-          "title": "20 Must-Know System Design Concepts",
-          "link": "https://neetcode.io/courses",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/01%20-%2020%20Must-Know%20System%20Design%20Concepts.md",
-          "how": "Watch or read all of it once. Don't try to memorize it."
-        },
-        {
-          "id": "xu-1",
+          "id": "xu-5",
           "type": "book",
           "src": "Alex Xu · Vol 1",
-          "title": "Ch 1 · Scale From Zero To Millions Of Users",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/02%20-%20Ch%201%20-%20Scale%20From%20Zero%20To%20Millions%20Of%20Users.md",
+          "title": "Ch 5 · Design Consistent Hashing",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/06%20-%20Ch%205%20-%20Design%20Consistent%20Hashing.md",
           "how": "Read the whole chapter. Then close it and redraw the design out loud."
         },
         {
-          "id": "xu-2",
+          "id": "xu-6",
           "type": "book",
           "src": "Alex Xu · Vol 1",
-          "title": "Ch 2 · Back-of-the-envelope Estimation",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/03%20-%20Ch%202%20-%20Back-of-the-envelope%20Estimation.md",
+          "title": "Ch 6 · Design A Key-value Store",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/07%20-%20Ch%206%20-%20Design%20A%20Key-value%20Store.md",
           "how": "Read the whole chapter. Then close it and redraw the design out loud."
         },
         {
-          "id": "xu-3",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 3 · A Framework For System Design Interviews",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/04%20-%20Ch%203%20-%20A%20Framework%20For%20System%20Design%20Interviews.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
-          "id": "r-4",
+          "id": "r-6",
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
           "redoFrom": [
-            "b-tr2",
-            "b-bt"
+            "b-bt",
+            "b-trie"
           ],
           "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
-      ],
-      "diff": 2
+      ]
     },
     {
-      "id": "z5",
-      "name": "Graphs + Intervals",
+      "id": "z7",
+      "name": "Graphs",
       "theme": "desert",
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "goal": "14 problems + 5 chapters. Say each design out loud.",
+      "start": "2027-01-14",
+      "end": "2027-01-20",
+      "goal": "All the graph lessons, then 7 problems. Say each design out loud.",
+      "diff": 3,
       "steps": [
         {
           "id": "l-graph",
@@ -575,6 +677,61 @@
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
+          "id": "xu-7",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 7 · Design A Unique ID Generator In Distributed Systems",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/08%20-%20Ch%207%20-%20Design%20A%20Unique%20ID%20Generator%20In%20Distributed%20Systems.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "r-g",
+          "type": "redo",
+          "src": "Self",
+          "title": "Redo every miss from an empty file",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-gr"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
+        }
+      ]
+    },
+    {
+      "id": "z8",
+      "name": "Intervals + Greedy",
+      "theme": "hills",
+      "start": "2027-01-21",
+      "end": "2027-01-27",
+      "goal": "Sorting lessons, then 7 problems. First mock of the plan.",
+      "diff": 3,
+      "steps": [
+        {
+          "id": "l-sort",
+          "type": "lesson",
+          "src": "NeetCode · Lesson",
+          "title": "Sorting Algorithms Cheat Sheet",
+          "link": "https://neetcode.io/courses",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/08%20-%20Sorting%20Algorithms%20Cheat%20Sheet.md",
+          "how": "Read it once, then keep it open as a reference. Don't memorize it."
+        },
+        {
+          "id": "dsa-s",
+          "type": "course",
+          "src": "NeetCode · Beginner DSA course",
+          "title": "Lessons 10–13: Sorting",
+          "problems": [
+            "10. Insertion Sort",
+            "11. Merge Sort",
+            "12. Quick Sort",
+            "13. Bucket Sort"
+          ],
+          "link": "https://neetcode.io/courses",
+          "optional": true,
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/07%20-%20Lessons%2010-13%20-%20Sorting%20%28optional%29.md",
+          "how": "Optional. Watch every lesson in this group, in order. Skip none."
+        },
+        {
           "id": "b-int",
           "type": "problems",
           "src": "NeetCode · Blind 75",
@@ -602,38 +759,6 @@
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
-          "id": "xu-4",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 4 · Design A Rate Limiter",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/05%20-%20Ch%204%20-%20Design%20A%20Rate%20Limiter.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
-          "id": "xu-5",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 5 · Design Consistent Hashing",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/06%20-%20Ch%205%20-%20Design%20Consistent%20Hashing.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
-          "id": "xu-6",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 6 · Design A Key-value Store",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/07%20-%20Ch%206%20-%20Design%20A%20Key-value%20Store.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
-          "id": "xu-7",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 7 · Design A Unique ID Generator In Distributed Systems",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/08%20-%20Ch%207%20-%20Design%20A%20Unique%20ID%20Generator%20In%20Distributed%20Systems.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
           "id": "xu-8",
           "type": "book",
           "src": "Alex Xu · Vol 1",
@@ -642,27 +767,40 @@
           "how": "Read the whole chapter. Then close it and redraw the design out loud."
         },
         {
-          "id": "r-5",
+          "id": "xu-9",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 9 · Design A Web Crawler",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/10%20-%20Ch%209%20-%20Design%20A%20Web%20Crawler.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "mock-1",
+          "type": "mock",
+          "src": "Friend or Pramp",
+          "title": "Mock 1: 2 mediums in 45 min, out loud"
+        },
+        {
+          "id": "r-i",
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
           "redoFrom": [
-            "b-gr",
             "b-int"
           ],
           "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
-      ],
-      "diff": 3
+      ]
     },
     {
-      "id": "z6",
-      "name": "DP Glacier",
+      "id": "z9",
+      "name": "DP Glacier I",
       "theme": "glacier",
-      "start": "2026-12-21",
-      "end": "2026-12-27",
-      "goal": "12 problems + 5 chapters. Holiday week: light days are OK.",
+      "start": "2027-01-28",
+      "end": "2027-02-03",
+      "goal": "DP lessons, then the first 5 one-dimension problems.",
+      "diff": 4,
       "steps": [
         {
           "id": "dsa-g",
@@ -681,14 +819,70 @@
           "id": "b-dp1",
           "type": "problems",
           "src": "NeetCode · Blind 75",
-          "title": "1-D Dynamic Programming",
+          "title": "1-D Dynamic Programming, part 1",
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
             "Climbing Stairs",
             "House Robber",
             "House Robber II",
             "Longest Palindromic Substring",
-            "Palindromic Substrings",
+            "Palindromic Substrings"
+          ],
+          "plinks": {
+            "Climbing Stairs": "climbing-stairs",
+            "House Robber": "house-robber",
+            "House Robber II": "house-robber-ii",
+            "Longest Palindromic Substring": "longest-palindromic-substring",
+            "Palindromic Substrings": "palindromic-substrings"
+          },
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/11%20-%201-D%20Dynamic%20Programming.md",
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+        },
+        {
+          "id": "xu-10",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 10 · Design A Notification System",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/11%20-%20Ch%2010%20-%20Design%20A%20Notification%20System.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "xu-11",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 11 · Design A News Feed System",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/12%20-%20Ch%2011%20-%20Design%20A%20News%20Feed%20System.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "r-d1",
+          "type": "redo",
+          "src": "Self",
+          "title": "Redo every miss from an empty file",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
+          "redoFrom": [
+            "b-dp1"
+          ],
+          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
+        }
+      ]
+    },
+    {
+      "id": "z10",
+      "name": "DP Glacier II",
+      "theme": "glacier",
+      "start": "2027-02-04",
+      "end": "2027-02-10",
+      "goal": "5 more one-dimension problems and 2 two-dimension ones. Write your STAR stories.",
+      "diff": 4,
+      "steps": [
+        {
+          "id": "b-dp1b",
+          "type": "problems",
+          "src": "NeetCode · Blind 75",
+          "title": "1-D Dynamic Programming, part 2",
+          "link": "https://neetcode.io/practice/practice/blind75",
+          "problems": [
             "Decode Ways",
             "Coin Change",
             "Maximum Product Subarray",
@@ -696,11 +890,6 @@
             "Longest Increasing Subsequence"
           ],
           "plinks": {
-            "Climbing Stairs": "climbing-stairs",
-            "House Robber": "house-robber",
-            "House Robber II": "house-robber-ii",
-            "Longest Palindromic Substring": "longest-palindromic-substring",
-            "Palindromic Substrings": "palindromic-substrings",
             "Decode Ways": "decode-ways",
             "Coin Change": "coin-change",
             "Maximum Product Subarray": "maximum-product-subarray",
@@ -728,30 +917,6 @@
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
-          "id": "xu-9",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 9 · Design A Web Crawler",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/10%20-%20Ch%209%20-%20Design%20A%20Web%20Crawler.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
-          "id": "xu-10",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 10 · Design A Notification System",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/11%20-%20Ch%2010%20-%20Design%20A%20Notification%20System.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
-          "id": "xu-11",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 11 · Design A News Feed System",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/12%20-%20Ch%2011%20-%20Design%20A%20News%20Feed%20System.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
           "id": "xu-12",
           "type": "book",
           "src": "Alex Xu · Vol 1",
@@ -760,35 +925,46 @@
           "how": "Read the whole chapter. Then close it and redraw the design out loud."
         },
         {
-          "id": "xu-13",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 13 · Design A Search Autocomplete System",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/14%20-%20Ch%2013%20-%20Design%20A%20Search%20Autocomplete%20System.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+          "id": "star",
+          "type": "do",
+          "src": "Self",
+          "title": "Write 8 STAR stories from Capital One",
+          "note": "Pick from your Achievement Log. One page each.",
+          "problems": [
+            "Owned a project end to end",
+            "Conflict with a teammate",
+            "A failure you wrote up yourself",
+            "Production incident",
+            "Mentored someone",
+            "Unclear requirements",
+            "Said no to a request",
+            "Used AI to ship faster"
+          ],
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Behavioral/STAR%20stories.md"
         },
         {
-          "id": "r-6",
+          "id": "r-d2",
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
           "redoFrom": [
-            "b-dp1",
+            "b-dp1b",
             "b-dp2"
           ],
           "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
-      ],
-      "diff": 4
+      ]
     },
     {
-      "id": "z7",
+      "id": "z11",
       "name": "Boss: Checkpoint",
       "theme": "gate",
-      "start": "2026-12-28",
-      "end": "2027-01-03",
+      "start": "2027-02-11",
+      "end": "2027-02-17",
       "goal": "Finish Blind 75. Prove it with a test.",
+      "diff": 4,
+      "boss": true,
       "steps": [
         {
           "id": "b-math",
@@ -845,19 +1021,11 @@
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
-          "id": "xu-14",
+          "id": "xu-13",
           "type": "book",
           "src": "Alex Xu · Vol 1",
-          "title": "Ch 14 · Design YouTube",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/15%20-%20Ch%2014%20-%20Design%20YouTube.md",
-          "how": "Read the whole chapter. Then close it and redraw the design out loud."
-        },
-        {
-          "id": "xu-15",
-          "type": "book",
-          "src": "Alex Xu · Vol 1",
-          "title": "Ch 15 · Design Google Drive",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/16%20-%20Ch%2015%20-%20Design%20Google%20Drive.md",
+          "title": "Ch 13 · Design A Search Autocomplete System",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/14%20-%20Ch%2013%20-%20Design%20A%20Search%20Autocomplete%20System.md",
           "how": "Read the whole chapter. Then close it and redraw the design out loud."
         },
         {
@@ -871,13 +1039,18 @@
             "b-two",
             "b-win",
             "b-stk",
+            "b-sa",
             "b-ll",
+            "b-bs",
             "b-tr1",
             "b-tr2",
+            "b-trh",
             "b-bt",
+            "b-trie",
             "b-gr",
             "b-int",
             "b-dp1",
+            "b-dp1b",
             "b-dp2",
             "b-math",
             "b-bit"
@@ -911,17 +1084,16 @@
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/22%20-%20Checkpoint%20test.md"
         }
-      ],
-      "diff": 4,
-      "boss": true
+      ]
     },
     {
-      "id": "z8",
+      "id": "z12",
       "name": "AI Rounds",
       "theme": "circuit",
-      "start": "2027-01-04",
-      "end": "2027-01-10",
+      "start": "2027-02-18",
+      "end": "2027-02-24",
       "goal": "Practice interviews where AI is allowed",
+      "diff": 4,
       "steps": [
         {
           "id": "ai-1",
@@ -959,6 +1131,25 @@
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/AI%20Coding%20Interviews/07%20-%2060-min%20build%20-%20rover%20on%20a%20grid.md"
         },
         {
+          "id": "xu-14",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 14 · Design YouTube",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/15%20-%20Ch%2014%20-%20Design%20YouTube.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        }
+      ]
+    },
+    {
+      "id": "z13",
+      "name": "OOD + Mocks",
+      "theme": "volcano",
+      "start": "2027-02-25",
+      "end": "2027-03-03",
+      "goal": "Object-oriented design lessons, a hard AI problem, and two mocks.",
+      "diff": 4,
+      "steps": [
+        {
           "id": "ood-0",
           "type": "course",
           "src": "NeetCode · OOD Interviews",
@@ -995,35 +1186,45 @@
           "how": "Watch the whole lesson. Then redo the design from scratch without looking."
         },
         {
-          "id": "star",
-          "type": "do",
-          "src": "Self",
-          "title": "Write 8 STAR stories from Capital One",
-          "note": "Pick from your Achievement Log. One page each.",
-          "problems": [
-            "Owned a project end to end",
-            "Conflict with a teammate",
-            "A failure you wrote up yourself",
-            "Production incident",
-            "Mentored someone",
-            "Unclear requirements",
-            "Said no to a request",
-            "Used AI to ship faster"
-          ],
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Behavioral/STAR%20stories.md"
-        }
-      ],
-      "diff": 4
-    },
-    {
-      "id": "z9",
-      "name": "Mediums I",
-      "theme": "volcano",
-      "diff": 4,
-      "start": "2027-01-11",
-      "end": "2027-01-17",
-      "goal": "12 extra mediums from NeetCode 150. Timed, 25 min each.",
-      "steps": [
+          "id": "ai-4b",
+          "type": "ai",
+          "src": "NeetCode · AI Coding Interviews",
+          "title": "Streaming Analytics (Hard)",
+          "link": "https://neetcode.io/practice/ai-coding",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/AI%20Coding%20Interviews/04%20-%20Streaming%20Analytics%20%28Hard%29.md",
+          "how": "Do the whole problem with your AI tool. Read every AI change before accepting it."
+        },
+        {
+          "id": "mock-2",
+          "type": "mock",
+          "src": "Friend or Pramp",
+          "title": "Mock 2: coding, 45 min, out loud"
+        },
+        {
+          "id": "mock-sd1",
+          "type": "mock",
+          "src": "Alex Xu · Vol 1",
+          "title": "System design mock: Ch 8 URL Shortener, 35 min, recorded",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/17%20-%20Mock%201%20-%20Ch%208%20URL%20Shortener.md"
+        },
+        {
+          "id": "xu-15",
+          "type": "book",
+          "src": "Alex Xu · Vol 1",
+          "title": "Ch 15 · Design Google Drive",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/16%20-%20Ch%2015%20-%20Design%20Google%20Drive.md",
+          "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "ddia",
+          "type": "book",
+          "src": "DDIA",
+          "title": "Replication · Sharding · Transactions",
+          "optional": true,
+          "note": "2nd ed: Ch 6, 7, 8. 1st ed: Ch 5, 6, 7. Optional.",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/DDIA/Replication%2C%20Sharding%2C%20Transactions.md",
+          "how": "Optional. Read the chapters once. Skip it if you are behind."
+        },
         {
           "id": "n-1",
           "type": "problems",
@@ -1047,7 +1248,8 @@
             "Time Based Key-Value Store": "time-based-key-value-store"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/15%20-%20Arrays%2C%20Stack%2C%20Binary%20Search.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "optional": true
         },
         {
           "id": "n-2",
@@ -1072,46 +1274,9 @@
             "Task Scheduler": "task-scheduling"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/16%20-%20Linked%20List%2C%20Heap.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "optional": true
         },
-        {
-          "id": "ai-4b",
-          "type": "ai",
-          "src": "NeetCode · AI Coding Interviews",
-          "title": "Streaming Analytics (Hard)",
-          "link": "https://neetcode.io/practice/ai-coding",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/AI%20Coding%20Interviews/04%20-%20Streaming%20Analytics%20%28Hard%29.md",
-          "how": "Do the whole problem with your AI tool. Read every AI change before accepting it."
-        },
-        {
-          "id": "mock-1",
-          "type": "mock",
-          "src": "Friend or Pramp",
-          "title": "Mock 1: 2 mediums in 45 min, out loud"
-        },
-        {
-          "id": "r-9",
-          "type": "redo",
-          "src": "Self",
-          "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
-          "redoFrom": [
-            "n-1",
-            "n-2"
-          ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
-        }
-      ]
-    },
-    {
-      "id": "z10",
-      "name": "Mediums II",
-      "theme": "storm",
-      "diff": 5,
-      "start": "2027-01-18",
-      "end": "2027-01-24",
-      "goal": "12 more mediums. Two mocks. Optional deep dive.",
-      "steps": [
         {
           "id": "n-3",
           "type": "problems",
@@ -1135,7 +1300,8 @@
             "Network Delay Time": "network-delay-time"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/17%20-%20Backtracking%2C%20Graphs.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "optional": true
         },
         {
           "id": "n-4",
@@ -1160,8 +1326,21 @@
             "Best Time to Buy and Sell Stock with Cooldown": "buy-and-sell-crypto-with-cooldown"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/18%20-%20Dynamic%20Programming.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
-        },
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "z14",
+      "name": "Boss: Final Checkpoint",
+      "theme": "spire",
+      "start": "2027-03-04",
+      "end": "2027-03-10",
+      "goal": "Prove you are ready. Then apply Mar 11.",
+      "diff": 5,
+      "boss": true,
+      "steps": [
         {
           "id": "ai-5",
           "type": "ai",
@@ -1171,53 +1350,6 @@
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/AI%20Coding%20Interviews/05%20-%20Build%20System%20%28Hard%29.md",
           "how": "Do the whole problem with your AI tool. Read every AI change before accepting it."
         },
-        {
-          "id": "mock-2",
-          "type": "mock",
-          "src": "Friend or Pramp",
-          "title": "Mock 2: coding, 45 min, out loud"
-        },
-        {
-          "id": "mock-sd1",
-          "type": "mock",
-          "src": "Alex Xu · Vol 1",
-          "title": "System design mock: Ch 8 URL Shortener, 35 min, recorded",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/17%20-%20Mock%201%20-%20Ch%208%20URL%20Shortener.md"
-        },
-        {
-          "id": "ddia",
-          "type": "book",
-          "src": "DDIA",
-          "title": "Replication · Sharding · Transactions",
-          "optional": true,
-          "note": "2nd ed: Ch 6, 7, 8. 1st ed: Ch 5, 6, 7. Optional.",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/DDIA/Replication%2C%20Sharding%2C%20Transactions.md",
-          "how": "Optional. Read the chapters once. Skip it if you are behind."
-        },
-        {
-          "id": "r-10",
-          "type": "redo",
-          "src": "Self",
-          "title": "Redo every miss from an empty file",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
-          "redoFrom": [
-            "n-3",
-            "n-4"
-          ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
-        }
-      ]
-    },
-    {
-      "id": "z11",
-      "name": "Boss: Final Checkpoint",
-      "theme": "spire",
-      "diff": 5,
-      "boss": true,
-      "start": "2027-01-25",
-      "end": "2027-01-31",
-      "goal": "Prove you are ready. Then apply Feb 1.",
-      "steps": [
         {
           "id": "mock-sd2",
           "type": "mock",
@@ -1263,7 +1395,7 @@
           "type": "gate",
           "src": "Self",
           "title": "Go / No-Go review",
-          "note": "All four must be true to apply Feb 1.",
+          "note": "All four must be true to apply Mar 11.",
           "problems": [
             "Both tests passed",
             "3+ mocks done",
@@ -1274,12 +1406,12 @@
       ]
     },
     {
-      "id": "z12",
+      "id": "z15",
       "name": "Wave 1 · AI-friendly",
       "theme": "coast",
       "diff": 5,
-      "start": "2027-02-01",
-      "end": "2027-02-07",
+      "start": "2027-03-11",
+      "end": "2027-03-17",
       "goal": "Apply. Keep 1 mock a week.",
       "steps": [
         {
@@ -1314,12 +1446,12 @@
       ]
     },
     {
-      "id": "z13",
+      "id": "z16",
       "name": "Wave 2 · Mixed loops",
       "theme": "city",
       "diff": 5,
-      "start": "2027-02-08",
-      "end": "2027-02-14",
+      "start": "2027-03-18",
+      "end": "2027-03-24",
       "goal": "Apply to mixed-style companies.",
       "steps": [
         {
@@ -1345,12 +1477,12 @@
       ]
     },
     {
-      "id": "z14",
+      "id": "z17",
       "name": "Wave 3 · Big names",
       "theme": "summit",
       "diff": 5,
-      "start": "2027-02-15",
-      "end": "2027-02-28",
+      "start": "2027-03-25",
+      "end": "2027-04-07",
       "goal": "Google, Meta, Apple after you have real loops behind you.",
       "steps": [
         {
@@ -1368,12 +1500,12 @@
       ]
     }
   ],
-  "applyStart": "2027-02-01",
+  "applyStart": "2027-03-11",
   "rules": [
     "Stuck 30 min? Watch the solution, close it, rewrite it alone. Retry in 5–7 days.",
     "Missed a day? Don't catch up. Resume where you left off.",
     "Dread, no progress for 2 weeks, bad sleep? Take a full week off, then go back 2 topics."
   ],
   "notesRepo": "https://github.com/onemokang/lc-stuff",
-  "interviewStart": "2027-02-01"
+  "interviewStart": "2027-03-11"
 }

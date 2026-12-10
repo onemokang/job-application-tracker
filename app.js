@@ -370,8 +370,15 @@ function buildMap() {
   refreshMap();
 }
 
+function reconcileDone() {
+  allSteps().forEach((s) => {
+    if (s.problems && s.problems.length && !isDone(s.id) && stepComplete(s)) PROG.done[s.id] = 1;
+  });
+}
+
 function refreshMap() {
   const root = $("#map");
+  reconcileDone();
   if (!mapBuilt) { updateStats(); return; }
   const steps = allSteps();
   const nextStep = steps.find((s) => !isDone(s.id) && !s.optional);
@@ -514,7 +521,7 @@ function openSheet(id) {
 function closeSheet() { $("#sheetRoot").innerHTML = ""; }
 
 function renderPrepStatic() {
-  $("#verdict").innerHTML = `<h3>Apply from Feb 1: realistic?</h3><ul>${(ROAD.verdict || []).map((v) => `<li>${esc(v)}</li>`).join("")}</ul>
+  $("#verdict").innerHTML = `<h3>Apply from ${esc(fmt(ROAD.applyStart))}: realistic?</h3><ul>${(ROAD.verdict || []).map((v) => `<li>${esc(v)}</li>`).join("")}</ul>
     <div class="when" style="margin-top:8px">Pace: ${esc(ROAD.pace)} · checked ${esc(fmt(ROAD.researchDate))}</div>`;
   $("#rules").innerHTML = `<h3>3 rules</h3><ul>${(ROAD.rules || []).map((v) => `<li>${esc(v)}</li>`).join("")}</ul>
     ${ROAD.notesRepo ? `<div class="when" style="margin-top:8px"><a href="${esc(ROAD.notesRepo)}" target="_blank" rel="noopener">My notes repo ↗</a> (private, sign in to GitHub)</div>` : ""}`;
@@ -599,7 +606,7 @@ async function init() {
   const chk = DATA.checkedAt ? new Date(DATA.checkedAt).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
   $("#checked").textContent = chk ? `Jobs checked ${chk} · robot runs twice a day · comp = total, from levels.fyi + postings` : "";
   $("#goal").innerHTML = `Target <b>≥ $${DATA.floorK || 200}K</b> total comp`;
-  $("#countdown").textContent = `Apply Feb 1 · ${daysTo(ROAD.applyStart)}d`;
+  $("#countdown").textContent = `Apply ${fmt(ROAD.applyStart)} · ${daysTo(ROAD.applyStart)}d`;
 
   wire();
   renderBanner();

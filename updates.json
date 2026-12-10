@@ -1,6 +1,25 @@
 {
   "entries": [
     {
+      "id": "2026-12-10T04:30Z",
+      "date": "2026-12-09",
+      "source": "site",
+      "bullets": [
+        {
+          "k": "site",
+          "text": "Prep map re-ordered: each lesson now comes right before the problems that use it."
+        },
+        {
+          "k": "site",
+          "text": "Tricky problems (Encode/Decode Strings, Product of Array, Min Window, hard Trees, Tries) moved into two Stretch weeks."
+        },
+        {
+          "k": "site",
+          "text": "Dates pushed about 5 weeks: apply from Mar 11. The extra-mediums weeks are now optional."
+        }
+      ]
+    },
+    {
       "id": "2026-12-09T07:07Z",
       "date": "2026-12-09",
       "source": "robot",
