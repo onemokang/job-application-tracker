@@ -3,19 +3,19 @@
   "start": "2026-11-16",
   "pace": "≈ 2–3 h/day · about 7 problems a week · light days are OK in holiday weeks",
   "verdict": [
-    "Applying from Mar 11 is realistic. Big names go last, after you have real loops behind you.",
+    "Applying from Mar 1 is realistic. Big names go last, after you have real loops behind you.",
     "Re-cut Dec 9: every lesson comes right before the problems that use it. Tricky problems are grouped into Stretch steps.",
-    "10 weeks of Blind 75 at about 7 problems a week, then AI rounds, OOD, mocks and two tests.",
+    "9 weeks of Blind 75 at about 7 problems a week, then AI rounds, OOD, mocks and two tests. The last weeks are short (5–6 days).",
     "Apply to AI-friendly companies first. Use them as live practice.",
     "Offers likely Apr–Jun. Rejections are normal. Don't quit before a signed offer.",
-    "Two tests (Feb 17, Mar 10) decide go or delay."
+    "Two tests (Feb 12, Feb 28) decide go or delay."
   ],
   "skip": [
     "NeetCode: Python for Beginners (stop at 21/82)",
     "NeetCode: Advanced Algorithms",
     "NeetCode: both System Design courses (Alex Xu covers it)",
     "NeetCode: Python OOP, SQL, Full Stack, OOD Patterns, JS, MongoDB, YouTube clone",
-    "DDIA before Feb 25 (optional)"
+    "DDIA before Feb 18 (optional)"
   ],
   "zones": [
     {
@@ -107,7 +107,7 @@
       "name": "Blind 75 · Foothills",
       "theme": "hills",
       "start": "2026-11-23",
-      "end": "2026-12-16",
+      "end": "2026-12-15",
       "goal": "Arrays, Hashing, Two Pointers, Sliding Window, Stack. Try 15 min, then watch the video, then retype.",
       "diff": 1,
       "steps": [
@@ -249,8 +249,8 @@
       "id": "z3",
       "name": "Blind 75 · Pine Forest",
       "theme": "forest",
-      "start": "2026-12-17",
-      "end": "2026-12-23",
+      "start": "2026-12-16",
+      "end": "2026-12-22",
       "goal": "Recursion lessons first, then Linked List and Binary Search. Two easy warm-ups are included.",
       "diff": 2,
       "steps": [
@@ -350,8 +350,8 @@
       "id": "z4",
       "name": "Trees",
       "theme": "lake",
-      "start": "2026-12-24",
-      "end": "2026-12-30",
+      "start": "2026-12-23",
+      "end": "2026-12-29",
       "goal": "Tree lessons, then 8 problems. Holiday week: light days are OK.",
       "diff": 2,
       "steps": [
@@ -448,8 +448,8 @@
       "id": "z5",
       "name": "Stretch I · The Tricky Ones",
       "theme": "volcano",
-      "start": "2026-12-31",
-      "end": "2027-01-06",
+      "start": "2026-12-30",
+      "end": "2027-01-05",
       "goal": "8 tricky problems from earlier topics. Missing these is expected. Try 15 min, watch the solution, retype.",
       "diff": 3,
       "steps": [
@@ -530,8 +530,8 @@
       "id": "z6",
       "name": "Backtracking, Heap + Tries",
       "theme": "storm",
-      "start": "2027-01-07",
-      "end": "2027-01-13",
+      "start": "2027-01-06",
+      "end": "2027-01-10",
       "goal": "Lessons first, then 2 core problems, then 3 stretch problems on Tries and heaps.",
       "diff": 3,
       "steps": [
@@ -622,8 +622,8 @@
       "id": "z7",
       "name": "Graphs",
       "theme": "desert",
-      "start": "2027-01-14",
-      "end": "2027-01-20",
+      "start": "2027-01-11",
+      "end": "2027-01-17",
       "goal": "All the graph lessons, then 7 problems. One is a grid backtracking problem.",
       "diff": 3,
       "steps": [
@@ -704,8 +704,8 @@
       "id": "z8",
       "name": "Intervals + Greedy",
       "theme": "hills",
-      "start": "2027-01-21",
-      "end": "2027-01-27",
+      "start": "2027-01-18",
+      "end": "2027-01-24",
       "goal": "Sorting lessons, then 7 problems, then 2 stretch problems that need Tries and graphs.",
       "diff": 3,
       "steps": [
@@ -813,8 +813,8 @@
       "id": "z9",
       "name": "DP Glacier I",
       "theme": "glacier",
-      "start": "2027-01-28",
-      "end": "2027-02-03",
+      "start": "2027-01-25",
+      "end": "2027-01-30",
       "goal": "DP lessons, then the first 5 one-dimension problems. First mock of the plan.",
       "diff": 4,
       "steps": [
@@ -893,8 +893,8 @@
       "id": "z10",
       "name": "DP Glacier II",
       "theme": "glacier",
-      "start": "2027-02-04",
-      "end": "2027-02-10",
+      "start": "2027-01-31",
+      "end": "2027-02-05",
       "goal": "5 more one-dimension problems and 2 two-dimension ones. Write your STAR stories.",
       "diff": 4,
       "steps": [
@@ -982,8 +982,8 @@
       "id": "z11",
       "name": "Boss: Checkpoint",
       "theme": "gate",
-      "start": "2027-02-11",
-      "end": "2027-02-17",
+      "start": "2027-02-06",
+      "end": "2027-02-12",
       "goal": "Finish Blind 75. Prove it with a test.",
       "diff": 4,
       "boss": true,
@@ -1113,8 +1113,8 @@
       "id": "z12",
       "name": "AI Rounds",
       "theme": "circuit",
-      "start": "2027-02-18",
-      "end": "2027-02-24",
+      "start": "2027-02-13",
+      "end": "2027-02-17",
       "goal": "Practice interviews where AI is allowed",
       "diff": 4,
       "steps": [
@@ -1167,8 +1167,8 @@
       "id": "z13",
       "name": "OOD + Mocks",
       "theme": "volcano",
-      "start": "2027-02-25",
-      "end": "2027-03-03",
+      "start": "2027-02-18",
+      "end": "2027-02-22",
       "goal": "Object-oriented design lessons, a hard AI problem, and two mocks.",
       "diff": 4,
       "steps": [
@@ -1358,9 +1358,9 @@
       "id": "z14",
       "name": "Boss: Final Checkpoint",
       "theme": "spire",
-      "start": "2027-03-04",
-      "end": "2027-03-10",
-      "goal": "Prove you are ready. Then apply Mar 11.",
+      "start": "2027-02-23",
+      "end": "2027-02-28",
+      "goal": "Prove you are ready. Then apply Mar 1.",
       "diff": 5,
       "boss": true,
       "steps": [
@@ -1418,7 +1418,7 @@
           "type": "gate",
           "src": "Self",
           "title": "Go / No-Go review",
-          "note": "All four must be true to apply Mar 11.",
+          "note": "All four must be true to apply Mar 1.",
           "problems": [
             "Both tests passed",
             "3+ mocks done",
@@ -1433,8 +1433,8 @@
       "name": "Wave 1 · AI-friendly",
       "theme": "coast",
       "diff": 5,
-      "start": "2027-03-11",
-      "end": "2027-03-17",
+      "start": "2027-03-01",
+      "end": "2027-03-07",
       "goal": "Apply. Keep 1 mock a week.",
       "steps": [
         {
@@ -1473,8 +1473,8 @@
       "name": "Wave 2 · Mixed loops",
       "theme": "city",
       "diff": 5,
-      "start": "2027-03-18",
-      "end": "2027-03-24",
+      "start": "2027-03-08",
+      "end": "2027-03-14",
       "goal": "Apply to mixed-style companies.",
       "steps": [
         {
@@ -1504,8 +1504,8 @@
       "name": "Wave 3 · Big names",
       "theme": "summit",
       "diff": 5,
-      "start": "2027-03-25",
-      "end": "2027-04-07",
+      "start": "2027-03-15",
+      "end": "2027-03-28",
       "goal": "Google, Meta, Apple after you have real loops behind you.",
       "steps": [
         {
@@ -1523,12 +1523,12 @@
       ]
     }
   ],
-  "applyStart": "2027-03-11",
+  "applyStart": "2027-03-01",
   "rules": [
     "Stuck 30 min? Watch the solution, close it, rewrite it alone. Retry in 5–7 days.",
     "Missed a day? Don't catch up. Resume where you left off.",
     "Dread, no progress for 2 weeks, bad sleep? Take a full week off, then go back 2 topics."
   ],
   "notesRepo": "https://github.com/onemokang/lc-stuff",
-  "interviewStart": "2027-03-11"
+  "interviewStart": "2027-03-01"
 }

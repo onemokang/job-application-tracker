@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-10T05:45Z",
+      "date": "2026-12-09",
+      "source": "site",
+      "bullets": [
+        {
+          "k": "site",
+          "text": "Apply date moved back to Mar 1. Some weeks are now 5-6 days, mostly near the end."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10T05:15Z",
       "date": "2026-12-09",
       "source": "site",
