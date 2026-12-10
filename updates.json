@@ -1,6 +1,25 @@
 {
   "entries": [
     {
+      "id": "2026-12-10T05:15Z",
+      "date": "2026-12-09",
+      "source": "site",
+      "bullets": [
+        {
+          "k": "site",
+          "text": "Prep map re-checked step by step: nothing now needs a lesson that comes later."
+        },
+        {
+          "k": "site",
+          "text": "Word Search moved to Graphs and Word Search II / Alien Dictionary to a Stretch step, after the lessons they need."
+        },
+        {
+          "k": "site",
+          "text": "Added two easy warm-ups (Two Sum II, Binary Search) before the problems that jump in difficulty."
+        }
+      ]
+    },
+    {
       "id": "2026-12-10T04:30Z",
       "date": "2026-12-09",
       "source": "site",

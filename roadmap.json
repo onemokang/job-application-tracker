@@ -4,7 +4,7 @@
   "pace": "≈ 2–3 h/day · about 7 problems a week · light days are OK in holiday weeks",
   "verdict": [
     "Applying from Mar 11 is realistic. Big names go last, after you have real loops behind you.",
-    "Re-cut Dec 9: every lesson comes right before the problems that use it. Tricky problems sit in two Stretch weeks.",
+    "Re-cut Dec 9: every lesson comes right before the problems that use it. Tricky problems are grouped into Stretch steps.",
     "10 weeks of Blind 75 at about 7 problems a week, then AI rounds, OOD, mocks and two tests.",
     "Apply to AI-friendly companies first. Use them as live practice.",
     "Offers likely Apr–Jun. Rejections are normal. Don't quit before a signed offer.",
@@ -182,16 +182,19 @@
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
             "Valid Palindrome",
+            "Two Sum II Input Array Is Sorted",
             "Container With Most Water",
             "3Sum"
           ],
           "plinks": {
             "Valid Palindrome": "is-palindrome",
+            "Two Sum II Input Array Is Sorted": "two-integer-sum-ii",
             "Container With Most Water": "max-water-container",
             "3Sum": "three-integer-sum"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/02%20-%20Two%20Pointers.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "note": "Two Sum II is not in Blind 75. It's an easy warm-up so 3Sum isn't a jump."
         },
         {
           "id": "b-win",
@@ -201,13 +204,11 @@
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
             "Best Time to Buy and Sell Stock",
-            "Longest Substring Without Repeating Characters",
-            "Longest Repeating Character Replacement"
+            "Longest Substring Without Repeating Characters"
           ],
           "plinks": {
             "Best Time to Buy and Sell Stock": "buy-and-sell-crypto",
-            "Longest Substring Without Repeating Characters": "longest-substring-without-duplicates",
-            "Longest Repeating Character Replacement": "longest-repeating-substring-with-replacement"
+            "Longest Substring Without Repeating Characters": "longest-substring-without-duplicates"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/03%20-%20Sliding%20Window.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
@@ -250,9 +251,22 @@
       "theme": "forest",
       "start": "2026-12-17",
       "end": "2026-12-23",
-      "goal": "Linked List and Binary Search: 7 problems. The recursion lessons get you ready for trees.",
+      "goal": "Recursion lessons first, then Linked List and Binary Search. Two easy warm-ups are included.",
       "diff": 2,
       "steps": [
+        {
+          "id": "dsa-b",
+          "type": "course",
+          "src": "NeetCode · Beginner DSA course",
+          "title": "Lessons 8–9: Recursion",
+          "problems": [
+            "8. Factorial",
+            "9. Fibonacci Sequence"
+          ],
+          "link": "https://neetcode.io/courses",
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/06%20-%20Lessons%208-9%20-%20Recursion.md",
+          "how": "Watch every lesson in this group, in order. Skip none."
+        },
         {
           "id": "b-ll",
           "type": "problems",
@@ -263,15 +277,15 @@
             "Reverse Linked List",
             "Merge Two Sorted Lists",
             "Linked List Cycle",
-            "Reorder List",
-            "Remove Nth Node From End of List"
+            "Remove Nth Node From End of List",
+            "Reorder List"
           ],
           "plinks": {
             "Reverse Linked List": "reverse-a-linked-list",
             "Merge Two Sorted Lists": "merge-two-sorted-linked-lists",
             "Linked List Cycle": "linked-list-cycle-detection",
-            "Reorder List": "reorder-linked-list",
-            "Remove Nth Node From End of List": "remove-node-from-end-of-linked-list"
+            "Remove Nth Node From End of List": "remove-node-from-end-of-linked-list",
+            "Reorder List": "reorder-linked-list"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/05%20-%20Linked%20List.md",
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
@@ -296,28 +310,18 @@
           "title": "Binary Search",
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
+            "Binary Search",
             "Find Minimum in Rotated Sorted Array",
             "Search in Rotated Sorted Array"
           ],
           "plinks": {
+            "Binary Search": "binary-search",
             "Find Minimum in Rotated Sorted Array": "find-minimum-in-rotated-sorted-array",
             "Search in Rotated Sorted Array": "find-target-in-rotated-sorted-array"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/04%20-%20Stack%20%2B%20Binary%20Search.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
-        },
-        {
-          "id": "dsa-b",
-          "type": "course",
-          "src": "NeetCode · Beginner DSA course",
-          "title": "Lessons 8–9: Recursion",
-          "problems": [
-            "8. Factorial",
-            "9. Fibonacci Sequence"
-          ],
-          "link": "https://neetcode.io/courses",
-          "notes": "https://github.com/onemokang/lc-stuff/blob/main/NeetCode%20Course%20-%20DSA/Algorithms%20and%20Data%20Structures%20for%20Beginners/06%20-%20Lessons%208-9%20-%20Recursion.md",
-          "how": "Watch every lesson in this group, in order. Skip none."
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "note": "Binary Search is not in Blind 75. It's an easy warm-up before the rotated-array problems."
         },
         {
           "id": "l-20",
@@ -446,7 +450,7 @@
       "theme": "volcano",
       "start": "2026-12-31",
       "end": "2027-01-06",
-      "goal": "7 tricky problems from earlier topics. Missing these is expected. Try 15 min, watch the solution, retype.",
+      "goal": "8 tricky problems from earlier topics. Missing these is expected. Try 15 min, watch the solution, retype.",
       "diff": 3,
       "steps": [
         {
@@ -459,17 +463,19 @@
             "Encode and Decode Strings",
             "Product of Array Except Self",
             "Longest Consecutive Sequence",
+            "Longest Repeating Character Replacement",
             "Minimum Window Substring"
           ],
           "plinks": {
             "Encode and Decode Strings": "string-encode-and-decode",
             "Product of Array Except Self": "products-of-array-discluding-self",
             "Longest Consecutive Sequence": "longest-consecutive-sequence",
+            "Longest Repeating Character Replacement": "longest-repeating-substring-with-replacement",
             "Minimum Window Substring": "minimum-window-with-characters"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/01%20-%20Arrays%20%26%20Hashing.md",
           "how": "These use a trick the lectures don't teach. Try 15 min alone, then watch the solution, then retype it. Missed is expected. Grade it honestly and the redo step brings it back.",
-          "note": "Minimum Window Substring is here too. Its notes are in the Sliding Window file."
+          "note": "The last two are Sliding Window problems. Their notes are in the Sliding Window file."
         },
         {
           "id": "b-trh",
@@ -526,7 +532,7 @@
       "theme": "storm",
       "start": "2027-01-07",
       "end": "2027-01-13",
-      "goal": "Lessons first, then 3 core problems, then 4 stretch problems on Tries and heaps.",
+      "goal": "Lessons first, then 2 core problems, then 3 stretch problems on Tries and heaps.",
       "diff": 3,
       "steps": [
         {
@@ -552,12 +558,10 @@
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
             "Combination Sum",
-            "Word Search",
             "Merge k Sorted Lists"
           ],
           "plinks": {
             "Combination Sum": "combination-target-sum",
-            "Word Search": "search-for-word",
             "Merge k Sorted Lists": "merge-k-sorted-linked-lists"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/08%20-%20Backtracking%2C%20Tries%2C%20Heap.md",
@@ -573,13 +577,11 @@
           "problems": [
             "Implement Trie (Prefix Tree)",
             "Design Add and Search Words Data Structure",
-            "Word Search II",
             "Find Median from Data Stream"
           ],
           "plinks": {
             "Implement Trie (Prefix Tree)": "implement-prefix-tree",
             "Design Add and Search Words Data Structure": "design-word-search-data-structure",
-            "Word Search II": "search-for-word-ii",
             "Find Median from Data Stream": "find-median-in-a-data-stream"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/08%20-%20Backtracking%2C%20Tries%2C%20Heap.md",
@@ -622,7 +624,7 @@
       "theme": "desert",
       "start": "2027-01-14",
       "end": "2027-01-20",
-      "goal": "All the graph lessons, then 7 problems. Say each design out loud.",
+      "goal": "All the graph lessons, then 7 problems. One is a grid backtracking problem.",
       "diff": 3,
       "steps": [
         {
@@ -657,24 +659,25 @@
           "link": "https://neetcode.io/practice/practice/blind75",
           "problems": [
             "Number of Islands",
+            "Word Search",
             "Clone Graph",
             "Pacific Atlantic Water Flow",
             "Course Schedule",
             "Number of Connected Components in an Undirected Graph",
-            "Graph Valid Tree",
-            "Alien Dictionary"
+            "Graph Valid Tree"
           ],
           "plinks": {
             "Number of Islands": "count-number-of-islands",
+            "Word Search": "search-for-word",
             "Clone Graph": "clone-graph",
             "Pacific Atlantic Water Flow": "pacific-atlantic-water-flow",
             "Course Schedule": "course-schedule",
             "Number of Connected Components in an Undirected Graph": "count-connected-components",
-            "Graph Valid Tree": "valid-tree",
-            "Alien Dictionary": "foreign-dictionary"
+            "Graph Valid Tree": "valid-tree"
           },
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/09%20-%20Graphs.md",
-          "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
+          "how": "Do every problem. 15 min alone, then watch the solution, then retype it.",
+          "note": "Word Search is a grid DFS with backtracking, so it lives here, after the Matrix DFS lesson. Its notes are in the Backtracking file."
         },
         {
           "id": "xu-7",
@@ -703,7 +706,7 @@
       "theme": "hills",
       "start": "2027-01-21",
       "end": "2027-01-27",
-      "goal": "Sorting lessons, then 7 problems. First mock of the plan.",
+      "goal": "Sorting lessons, then 7 problems, then 2 stretch problems that need Tries and graphs.",
       "diff": 3,
       "steps": [
         {
@@ -759,6 +762,24 @@
           "how": "Do every problem. 15 min alone, then watch the solution, then retype it."
         },
         {
+          "id": "b-st2",
+          "type": "problems",
+          "src": "NeetCode · Blind 75",
+          "title": "Stretch: hard grids and graphs",
+          "link": "https://neetcode.io/practice/practice/blind75",
+          "problems": [
+            "Word Search II",
+            "Alien Dictionary"
+          ],
+          "plinks": {
+            "Word Search II": "search-for-word-ii",
+            "Alien Dictionary": "foreign-dictionary"
+          },
+          "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/09%20-%20Graphs.md",
+          "how": "These use a trick the lectures don't teach. Try 15 min alone, then watch the solution, then retype it. Missed is expected. Grade it honestly and the redo step brings it back.",
+          "note": "Word Search II needs Tries (week of Jan 7) and grid DFS (last week). Its notes are in the Backtracking file."
+        },
+        {
           "id": "xu-8",
           "type": "book",
           "src": "Alex Xu · Vol 1",
@@ -775,19 +796,14 @@
           "how": "Read the whole chapter. Then close it and redraw the design out loud."
         },
         {
-          "id": "mock-1",
-          "type": "mock",
-          "src": "Friend or Pramp",
-          "title": "Mock 1: 2 mediums in 45 min, out loud"
-        },
-        {
           "id": "r-i",
           "type": "redo",
           "src": "Self",
           "title": "Redo every miss from an empty file",
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/Practice/Blind%2075%20and%20NeetCode%20150/20%20-%20Redo%20log.md",
           "redoFrom": [
-            "b-int"
+            "b-int",
+            "b-st2"
           ],
           "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tick it when you solve it alone. If you miss it again, retry in 5-7 days."
         }
@@ -799,7 +815,7 @@
       "theme": "glacier",
       "start": "2027-01-28",
       "end": "2027-02-03",
-      "goal": "DP lessons, then the first 5 one-dimension problems.",
+      "goal": "DP lessons, then the first 5 one-dimension problems. First mock of the plan.",
       "diff": 4,
       "steps": [
         {
@@ -853,6 +869,12 @@
           "title": "Ch 11 · Design A News Feed System",
           "notes": "https://github.com/onemokang/lc-stuff/blob/main/System%20Design/Alex%20Xu%20Vol%201/12%20-%20Ch%2011%20-%20Design%20A%20News%20Feed%20System.md",
           "how": "Read the whole chapter. Then close it and redraw the design out loud."
+        },
+        {
+          "id": "mock-1",
+          "type": "mock",
+          "src": "Friend or Pramp",
+          "title": "Mock 1: 2 mediums in 45 min, out loud"
         },
         {
           "id": "r-d1",
@@ -1049,6 +1071,7 @@
             "b-trie",
             "b-gr",
             "b-int",
+            "b-st2",
             "b-dp1",
             "b-dp1b",
             "b-dp2",
