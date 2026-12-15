@@ -68,7 +68,7 @@
         "payMin": 186065,
         "payMax": 218900,
         "payLabel": "$186K–$219K",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       }
     },
     {
@@ -118,7 +118,7 @@
         "payMin": null,
         "payMax": null,
         "payLabel": null,
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       }
     },
     {
@@ -168,7 +168,7 @@
         "payMin": 320000,
         "payMax": 320000,
         "payLabel": "$320K",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       }
     },
     {
@@ -238,19 +238,19 @@
         "payMin": 192000,
         "payMax": 240000,
         "payLabel": "$192K–$240K",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       }
     },
     {
       "rank": 3,
       "style": "ai",
       "company": "DoorDash",
-      "role": "Senior Software Engineer, Backend (All Teams)",
-      "location": "San Francisco · New York City · Sunnyvale",
+      "role": "Senior Software Engineer, Motion Planning – DOT",
+      "location": "San Francisco",
       "workMode": "Onsite/Hybrid",
       "comp": "$289K–$381K",
       "why": "Official: AI Code Craft replaced trad. coding rounds; other rounds are explicitly non-leetcode",
-      "link": "https://job-boards.greenhouse.io/doordashusa/jobs/8136498",
+      "link": "https://job-boards.greenhouse.io/doordashusa/jobs/7763162",
       "notes": "Fully replaced classic coding rounds org-wide.",
       "styleNote": "Official company blog (Mar 2026): AI Code Craft now the primary onsite round, explicitly replacing traditional coding rounds company-wide. Other rounds explicitly marketed as 'not LeetCode-style' too.",
       "tc": {
@@ -261,14 +261,14 @@
       "floor": "ok",
       "styleChecked": "2026-11-15",
       "live": {
-        "id": "8136498",
-        "title": "Senior Software Engineer, Backend (All Teams)",
-        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8136498",
+        "id": "7763162",
+        "title": "Senior Software Engineer, Motion Planning – DOT",
+        "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7763162",
         "ats": "greenhouse",
-        "payMin": 159800,
-        "payMax": 235000,
-        "payLabel": "$160K–$235K",
-        "checked": "2026-12-14"
+        "payMin": 168000,
+        "payMax": 247000,
+        "payLabel": "$168K–$247K",
+        "checked": "2026-12-15"
       }
     },
     {
@@ -338,7 +338,7 @@
         "payMin": 204000,
         "payMax": 280000,
         "payLabel": "$204K–$280K",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       }
     },
     {
@@ -368,7 +368,7 @@
         "payMin": 200000,
         "payMax": 287500,
         "payLabel": "$200K–$288K",
-        "checked": "2026-12-14"
+        "checked": "2026-12-15"
       }
     }
   ],
@@ -438,12 +438,9 @@
     "Coinbase": [
       "7483221",
       "7701645",
-      "7812407",
       "7964398",
       "8082199",
-      "8094196",
       "8103569",
-      "8139750",
       "8164730",
       "8172100",
       "8177946",
@@ -466,8 +463,6 @@
       "6599474",
       "7763162",
       "8024644",
-      "8136498",
-      "8138486",
       "8163709",
       "8180903",
       "8191134",
@@ -501,6 +496,7 @@
       "7bfa613e-151c-469b-9973-c89ee3d14838",
       "8101bdeb-69ff-4797-838b-7344842b85a4",
       "8fa367de-71ba-409e-befd-175a163acb1b",
+      "8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
       "939892e5-5273-4bfc-8c41-a6c51cabb228",
       "a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2",
       "b7514711-8a29-4bd2-a97a-967be14e336f",
@@ -519,7 +515,6 @@
       "5a4a6ea7-fcfb-4639-83ce-90266cad1548",
       "5db01aa4-92eb-4796-bd7e-446ea98402f2",
       "6796fd48-b377-4943-9149-1dcc0b3b2562",
-      "6aa02c13-d9db-4624-b4ce-cc467562e2ed",
       "6e96b818-2350-4601-8bdd-7ddd6c4a5f6d",
       "95b87897-68dc-47c0-a4c0-2320d36dafac",
       "9792736b-382f-4c2d-90eb-f53134ea5d37",
@@ -534,6 +529,6 @@
       "ed704306-6585-4a76-ba8c-d23565ae6b9c"
     ]
   },
-  "lastUpdated": "2026-12-14T10:13:07.704534+00:00",
-  "checkedAt": "2026-12-14T10:13:07.704534+00:00"
+  "lastUpdated": "2026-12-15T07:54:44.989866+00:00",
+  "checkedAt": "2026-12-15T07:54:44.989866+00:00"
 }

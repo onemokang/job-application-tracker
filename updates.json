@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "id": "2026-12-15T07:54Z",
+      "date": "2026-12-15",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "link",
+          "text": "DoorDash: posting closed → Sr SWE, Motion Planning – DOT, San Francisco"
+        },
+        {
+          "k": "new",
+          "text": "Ramp: +1 new role (e.g. SWE, Backend, Billing)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10T10:47Z",
       "date": "2026-12-10",
       "source": "robot",
@@ -230,17 +245,6 @@
         {
           "k": "new",
           "text": "Ramp: +16 new roles (e.g. Sr Engineer, Backend, Vendor Management)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-17T04:46Z",
-      "date": "2026-11-16",
-      "source": "robot",
-      "bullets": [
-        {
-          "k": "new",
-          "text": "Anthropic: +1 new role (e.g. SWE, Datacenter Server Lifecycle)"
         }
       ]
     }
