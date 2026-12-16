@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-16T04:50Z",
+      "date": "2026-12-15",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "new",
+          "text": "Coinbase: +1 new role (e.g. SWE (Prime Spot))"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15T07:54Z",
       "date": "2026-12-15",
       "source": "robot",
@@ -230,21 +241,6 @@
         {
           "k": "new",
           "text": "Ramp: +1 new role (e.g. Sr SWE, Product Foundations)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-17T19:19Z",
-      "date": "2026-11-17",
-      "source": "robot",
-      "bullets": [
-        {
-          "k": "new",
-          "text": "Coinbase: +1 new role (e.g. Sr SWE, Financial Integrity)"
-        },
-        {
-          "k": "new",
-          "text": "Ramp: +16 new roles (e.g. Sr Engineer, Backend, Vendor Management)"
         }
       ]
     }
