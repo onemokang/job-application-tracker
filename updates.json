@@ -11,7 +11,7 @@
         },
         {
           "k": "site",
-          "text": "Redo list now counts how many times you missed a problem. From the 3rd miss it says to rewatch the lesson first."
+          "text": "Redo list: each problem shows a red Missed N× tag once you have missed it more than once, and a date tag while it waits."
         },
         {
           "k": "site",

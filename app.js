@@ -498,12 +498,10 @@ function openSheet(id) {
   if (s.redoFrom) {
     const row = (x) => {
       const st = retryState(x.rk), solved = !!PROG.redo[x.rk], hasRetry = st === "wait";
-      const n = missCount(x), lab = `Missed ${n} times`;
-      const note = st === "wait" ? `<div class="rn">${lab}. Try it again on ${esc(fmt(PROG.retry[x.rk]))}.</div>`
-        : st === "due" ? `<div class="rn hot">${lab}. Time to retry it.</div>` : "";
-      const hint = n >= 3 && (st === "wait" || st === "due") ? `<div class="rn hint">Rewatch the lesson first, then retry from an empty file.</div>` : "";
-      return `<li><div class="r1"><label class="ro">${esc(x.p)}</label>${openA(x.url, x.p)}</div>
-        <div class="gr"><button type="button" class="gb clean${solved ? " on" : ""}" data-solve="${esc(x.rk)}">Solved alone</button><button type="button" class="gb missed${hasRetry ? " on" : ""}" data-retry="${esc(x.rk)}">Missed again</button></div>${note}${hint}</li>`;
+      const n = missCount(x);
+      const tags = `${st === "wait" ? `<span class="bd wait">${esc(fmt(PROG.retry[x.rk]))}</span>` : ""}${n >= 2 && !solved ? `<span class="bd missed">Missed ${n}×</span>` : ""}`;
+      return `<li><div class="r1"><label class="ro"><span class="nm">${esc(x.p)}</span>${tags}</label>${openA(x.url, x.p)}</div>
+        <div class="gr"><button type="button" class="gb clean${solved ? " on" : ""}" data-solve="${esc(x.rk)}">Solved alone</button><button type="button" class="gb missed${hasRetry ? " on" : ""}" data-retry="${esc(x.rk)}">Missed again</button></div></li>`;
     };
     const items = redoItems(s);
     const groups = [
