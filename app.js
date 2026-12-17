@@ -215,7 +215,7 @@ async function toggleApplied(key) {
 /* ---------- prep progress ---------- */
 function normProg(o) {
   o = o || {};
-  return { done: o.done || {}, probs: o.probs || {}, grade: o.grade || {}, redo: o.redo || {}, updatedAt: o.updatedAt || "" };
+  return { done: o.done || {}, probs: o.probs || {}, grade: o.grade || {}, redo: o.redo || {}, retry: o.retry || {}, updatedAt: o.updatedAt || "" };
 }
 function loadProg() {
   try { return normProg(JSON.parse(localStorage.getItem(PROG_KEY))); }
@@ -275,6 +275,26 @@ function redoItems(rs) {
   return out;
 }
 const redoDone = (items) => items.filter((x) => PROG.redo[x.rk]).length;
+function retryDate(days) {
+  const d = today0();
+  d.setDate(d.getDate() + days);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+function retryState(rk) {
+  const when = (PROG.retry || {})[rk];
+  if (!when || PROG.redo[rk]) return "";
+  return dateOnly(when) <= today0() ? "due" : "wait";
+}
+function dueRetries() {
+  const out = [];
+  for (const s of allSteps()) {
+    if (!s.redoFrom) continue;
+    for (const item of redoItems(s)) {
+      if (retryState(item.rk) === "due") out.push({ step: s, item });
+    }
+  }
+  return out;
+}
 
 /* ---------- prep map ---------- */
 let mapBuilt = false;
@@ -429,11 +449,21 @@ function updateStats() {
   const state = !started ? `<span class="chip go">Starts ${esc(fmt(ROAD.start))} · ${daysTo(ROAD.start)}d</span>`
     : behind ? `<span class="chip" style="color:var(--amber)">Behind by ${behind} step${behind > 1 ? "s" : ""}</span>`
     : `<span class="chip" style="color:var(--green)">On track</span>`;
+  const nDue = dueRetries().length;
   $("#prepStats").innerHTML = `
     <div class="pstats"><span class="chip">${d}/${steps.length} steps</span>${state}
     ${cur ? `<span class="chip">Now: ${esc(cur.name)}</span>` : ""}
+    ${nDue ? `<button type="button" class="chip due" id="retryChip">${nDue} retry${nDue > 1 ? "s" : ""} due</button>` : ""}
     <span class="chip go">Apply ${esc(fmt(ROAD.applyStart))} · ${daysTo(ROAD.applyStart)}d</span></div>
     <div class="pbar"><i style="width:${pct}%"></i></div>`;
+  const retryChip = $("#retryChip");
+  if (retryChip) retryChip.onclick = () => {
+    const first = dueRetries()[0];
+    if (!first) return;
+    const n = $(`.node[data-id="${first.step.id}"]`);
+    if (n) n.scrollIntoView({ behavior: "smooth", block: "center" });
+    openSheet(first.step.id);
+  };
 }
 
 function jumpNext() {
@@ -458,9 +488,16 @@ function openSheet(id) {
     return `<li><div class="r1"><label${graded ? ' class="ro"' : ""}>${lead}${esc(p)}</label>${openA(probUrl(s, p), p)}</div>${pills}</li>`;
   }).join("");
   if (s.redoFrom) {
-    const items = redoItems(s);
+    const rank = (x) => ({ due: 0, wait: 1 }[retryState(x.rk)] ?? 2);
+    const items = redoItems(s).sort((a, b) => rank(a) - rank(b));
     probs = items.length
-      ? items.map((x) => `<li><div class="r1"><label><input type="checkbox" data-r="${esc(x.rk)}" ${PROG.redo[x.rk] ? "checked" : ""}>${esc(x.p)}<span class="bd ${x.g}">${x.g === "missed" ? "Missed" : "Shaky"}</span></label>${openA(x.url, x.p)}</div></li>`).join("")
+      ? items.map((x) => {
+        const st = retryState(x.rk);
+        const badge = st === "due" ? `<span class="bd due">Due</span>`
+          : st === "wait" ? `<span class="bd wait">Retry ${esc(fmt(PROG.retry[x.rk]))}</span>` : "";
+        return `<li><div class="r1"><label><input type="checkbox" data-r="${esc(x.rk)}" ${PROG.redo[x.rk] ? "checked" : ""}>${esc(x.p)}<span class="bd ${x.g}">${x.g === "missed" ? "Missed" : "Shaky"}</span></label>${openA(x.url, x.p)}</div>
+          <div class="r2">${badge}<button type="button" class="rb" data-retry="${esc(x.rk)}">Missed again</button></div></li>`;
+      }).join("")
       : `<li class="empty">Nothing here yet. Mark problems Shaky or Missed in the earlier steps and they show up in this list.</li>`;
   }
   $("#sheetRoot").innerHTML = `
@@ -514,8 +551,16 @@ function openSheet(id) {
     syncBtn();
   });
   $$("#sheet input[data-r]").forEach((c) => c.onchange = () => {
-    if (c.checked) PROG.redo[c.dataset.r] = 1; else delete PROG.redo[c.dataset.r];
+    if (c.checked) { PROG.redo[c.dataset.r] = 1; delete PROG.retry[c.dataset.r]; }
+    else delete PROG.redo[c.dataset.r];
     saveProg(); refreshMap();
+    openSheet(id);
+  });
+  $$("#sheet button[data-retry]").forEach((b) => b.onclick = () => {
+    delete PROG.redo[b.dataset.retry];
+    PROG.retry[b.dataset.retry] = retryDate(6);
+    saveProg(); refreshMap();
+    openSheet(id);
   });
 }
 function closeSheet() { $("#sheetRoot").innerHTML = ""; }

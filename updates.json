@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-17T01:40Z",
+      "date": "2026-12-16",
+      "source": "site",
+      "bullets": [
+        {
+          "k": "site",
+          "text": "Redo list: Missed again schedules the problem for 6 days later. A red chip appears on the map when it is due."
+        }
+      ]
+    },
+    {
       "id": "2026-12-16T04:50Z",
       "date": "2026-12-15",
       "source": "robot",
