@@ -215,7 +215,7 @@ async function toggleApplied(key) {
 /* ---------- prep progress ---------- */
 function normProg(o) {
   o = o || {};
-  return { done: o.done || {}, probs: o.probs || {}, grade: o.grade || {}, redo: o.redo || {}, retry: o.retry || {}, updatedAt: o.updatedAt || "" };
+  return { done: o.done || {}, probs: o.probs || {}, grade: o.grade || {}, redo: o.redo || {}, retry: o.retry || {}, miss: o.miss || {}, updatedAt: o.updatedAt || "" };
 }
 function loadProg() {
   try { return normProg(JSON.parse(localStorage.getItem(PROG_KEY))); }
@@ -275,6 +275,7 @@ function redoItems(rs) {
   return out;
 }
 const redoDone = (items) => items.filter((x) => PROG.redo[x.rk]).length;
+const missCount = (x) => ((PROG.miss || {})[x.rk] || 0) + (x.g === "missed" ? 1 : 0);
 function retryDate(days) {
   const d = today0();
   d.setDate(d.getDate() + days);
@@ -495,10 +496,12 @@ function openSheet(id) {
   if (s.redoFrom) {
     const row = (x) => {
       const st = retryState(x.rk), solved = !!PROG.redo[x.rk], hasRetry = !solved && !!PROG.retry[x.rk];
-      const note = st === "wait" ? `<div class="rn">Missed again. Try it again on ${esc(fmt(PROG.retry[x.rk]))}.</div>`
-        : st === "due" ? `<div class="rn hot">You missed this again. Time to retry it.</div>` : "";
+      const n = missCount(x), lab = n >= 2 ? `Missed ${n} times` : "Missed again";
+      const note = st === "wait" ? `<div class="rn">${lab}. Try it again on ${esc(fmt(PROG.retry[x.rk]))}.</div>`
+        : st === "due" ? `<div class="rn hot">${lab}. Time to retry it.</div>` : "";
+      const hint = n >= 3 && (st === "wait" || st === "due") ? `<div class="rn hint">Rewatch the lesson first, then retry from an empty file.</div>` : "";
       return `<li><div class="r1"><label class="ro">${esc(x.p)}<span class="bd ${x.g}">${x.g === "missed" ? "Missed" : "Shaky"} before</span></label>${openA(x.url, x.p)}</div>
-        <div class="gr"><button type="button" class="gb clean${solved ? " on" : ""}" data-solve="${esc(x.rk)}">Solved alone</button><button type="button" class="gb missed${hasRetry ? " on" : ""}" data-retry="${esc(x.rk)}">Missed again</button></div>${note}</li>`;
+        <div class="gr"><button type="button" class="gb clean${solved ? " on" : ""}" data-solve="${esc(x.rk)}">Solved alone</button><button type="button" class="gb missed${hasRetry ? " on" : ""}" data-retry="${esc(x.rk)}">Missed again</button></div>${note}${hint}</li>`;
     };
     const items = redoItems(s);
     const groups = [
@@ -571,6 +574,8 @@ function openSheet(id) {
   $$("#sheet button[data-retry]").forEach((b) => b.onclick = () => {
     delete PROG.redo[b.dataset.retry];
     PROG.retry[b.dataset.retry] = retryDate(6);
+    PROG.miss = PROG.miss || {};
+    PROG.miss[b.dataset.retry] = (PROG.miss[b.dataset.retry] || 0) + 1;
     saveProg(); refreshMap();
     openSheet(id);
   });

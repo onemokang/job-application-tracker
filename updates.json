@@ -8,6 +8,10 @@
         {
           "k": "site",
           "text": "Redo list: each problem now has Solved alone / Missed again. Missed again moves it to Come back later for 6 days, then it shows as to redo on the map."
+        },
+        {
+          "k": "site",
+          "text": "Redo list now counts how many times you missed a problem. From the 3rd miss it says to rewatch the lesson first."
         }
       ]
     },
