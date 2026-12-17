@@ -239,11 +239,7 @@ details .more{font-size:12.5px;color:var(--muted);margin-top:6px;display:grid;ga
 #sheet .pl .gr{display:flex;gap:6px}
 #sheet .pl .gb{flex:1;padding:6px 4px;border-radius:9px;border:1.5px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:700;cursor:pointer}
 #sheet .pl .gb.clean.on{background:var(--green);border-color:var(--green);color:#fff}
-#sheet .pl .gb.shaky.on{background:#e8a317;border-color:#e8a317;color:#fff}
 #sheet .pl .gb.missed.on{background:#e5484d;border-color:#e5484d;color:#fff}
-#sheet .pl .bd{margin-left:auto;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;padding:2px 7px;border-radius:999px;color:#fff}
-#sheet .pl .bd.shaky{background:#e8a317}
-#sheet .pl .bd.missed{background:#e5484d}
 #sheet .lg{margin-top:10px;font-size:12px;line-height:1.45;color:var(--muted)}
 #sheet .lg b{color:var(--ink)}
 #sheet .pl .gh{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-top:8px}
@@ -257,7 +253,6 @@ details .more{font-size:12.5px;color:var(--muted);margin-top:6px;display:grid;ga
 #sheet .pl label.ro{cursor:default}
 #sheet .pl .st{width:18px;height:18px;flex:none;border-radius:50%;border:2px solid var(--muted);display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff;line-height:1;box-sizing:border-box}
 #sheet .pl .st.clean{background:var(--green);border-color:var(--green)}
-#sheet .pl .st.shaky{background:#e8a317;border-color:#e8a317}
 #sheet .pl .st.missed{background:#e5484d;border-color:#e5484d}
 #sheet .pl .st.legacy{background:var(--muted);border-color:var(--muted)}
 #sheet .row .btn:disabled{opacity:.55;cursor:default}

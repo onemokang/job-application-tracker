@@ -12,6 +12,10 @@
         {
           "k": "site",
           "text": "Redo list now counts how many times you missed a problem. From the 3rd miss it says to rewatch the lesson first."
+        },
+        {
+          "k": "site",
+          "text": "Shaky and Missed are now one grade, Missed. Old Shaky grades were converted automatically."
         }
       ]
     },

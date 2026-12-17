@@ -241,7 +241,7 @@
             "b-win",
             "b-stk"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -342,7 +342,7 @@
             "b-ll",
             "b-bs"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -440,7 +440,7 @@
             "b-tr1",
             "b-tr2"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -522,7 +522,7 @@
             "b-sa",
             "b-trh"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -614,7 +614,7 @@
             "b-bt",
             "b-trie"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -696,7 +696,7 @@
           "redoFrom": [
             "b-gr"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -805,7 +805,7 @@
             "b-int",
             "b-st2"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -885,7 +885,7 @@
           "redoFrom": [
             "b-dp1"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -974,7 +974,7 @@
             "b-dp1b",
             "b-dp2"
           ],
-          "how": "Open this step to see the problems you marked Shaky or Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
+          "how": "Open this step to see the problems you marked Missed. Redo each from an empty file. Tap Solved alone when you get it. If you miss it again, tap Missed again and it comes back in 6 days."
         }
       ]
     },
@@ -1078,7 +1078,7 @@
             "b-math",
             "b-bit"
           ],
-          "how": "Open this step to see every Blind 75 problem you marked Shaky or Missed. Pick the 10 you are least sure of and redo each from an empty file in 25 min."
+          "how": "Open this step to see every Blind 75 problem you marked Missed. Pick the 10 you are least sure of and redo each from an empty file in 25 min."
         },
         {
           "id": "pat",

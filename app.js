@@ -215,7 +215,9 @@ async function toggleApplied(key) {
 /* ---------- prep progress ---------- */
 function normProg(o) {
   o = o || {};
-  return { done: o.done || {}, probs: o.probs || {}, grade: o.grade || {}, redo: o.redo || {}, retry: o.retry || {}, miss: o.miss || {}, updatedAt: o.updatedAt || "" };
+  const grade = {};
+  for (const [k, v] of Object.entries(o.grade || {})) grade[k] = v === "shaky" ? "missed" : v;
+  return { done: o.done || {}, probs: o.probs || {}, grade, redo: o.redo || {}, retry: o.retry || {}, miss: o.miss || {}, updatedAt: o.updatedAt || "" };
 }
 function loadProg() {
   try { return normProg(JSON.parse(localStorage.getItem(PROG_KEY))); }
@@ -249,7 +251,7 @@ function toggleProb(id, i) {
   setDone(id, stepComplete(s));
   saveProg(); refreshMap();
 }
-const GRADES = [["clean", "Clean"], ["shaky", "Shaky"], ["missed", "Missed"]];
+const GRADES = [["clean", "Clean"], ["missed", "Missed"]];
 function setGrade(id, i, g) {
   const s = stepById(id), k = `${id}:${i}`;
   if (PROG.grade[k] === g) { delete PROG.grade[k]; delete PROG.probs[k]; }
@@ -269,13 +271,13 @@ function redoItems(rs) {
     if (!src || !src.problems) continue;
     src.problems.forEach((p, i) => {
       const g = PROG.grade[`${sid}:${i}`];
-      if (g === "shaky" || g === "missed") out.push({ rk: `${rs.id}|${sid}:${i}`, p, g, url: probUrl(src, p) });
+      if (g === "missed") out.push({ rk: `${rs.id}|${sid}:${i}`, p, url: probUrl(src, p) });
     });
   }
   return out;
 }
 const redoDone = (items) => items.filter((x) => PROG.redo[x.rk]).length;
-const missCount = (x) => ((PROG.miss || {})[x.rk] || 0) + (x.g === "missed" ? 1 : 0);
+const missCount = (x) => ((PROG.miss || {})[x.rk] || 0) + 1;
 function retryDate(days) {
   const d = today0();
   d.setDate(d.getDate() + days);
@@ -496,11 +498,11 @@ function openSheet(id) {
   if (s.redoFrom) {
     const row = (x) => {
       const st = retryState(x.rk), solved = !!PROG.redo[x.rk], hasRetry = st === "wait";
-      const n = missCount(x), lab = n >= 2 ? `Missed ${n} times` : "Missed again";
+      const n = missCount(x), lab = `Missed ${n} times`;
       const note = st === "wait" ? `<div class="rn">${lab}. Try it again on ${esc(fmt(PROG.retry[x.rk]))}.</div>`
         : st === "due" ? `<div class="rn hot">${lab}. Time to retry it.</div>` : "";
       const hint = n >= 3 && (st === "wait" || st === "due") ? `<div class="rn hint">Rewatch the lesson first, then retry from an empty file.</div>` : "";
-      return `<li><div class="r1"><label class="ro">${esc(x.p)}<span class="bd ${x.g}">${x.g === "missed" ? "Missed" : "Shaky"} before</span></label>${openA(x.url, x.p)}</div>
+      return `<li><div class="r1"><label class="ro">${esc(x.p)}</label>${openA(x.url, x.p)}</div>
         <div class="gr"><button type="button" class="gb clean${solved ? " on" : ""}" data-solve="${esc(x.rk)}">Solved alone</button><button type="button" class="gb missed${hasRetry ? " on" : ""}" data-retry="${esc(x.rk)}">Missed again</button></div>${note}${hint}</li>`;
     };
     const items = redoItems(s);
@@ -511,7 +513,7 @@ function openSheet(id) {
     ];
     probs = items.length
       ? groups.filter(([, g]) => g.length).map(([t, g]) => `<li class="gh">${t} · ${g.length}</li>${g.map(row).join("")}`).join("")
-      : `<li class="empty">Nothing here yet. Mark problems Shaky or Missed in the earlier steps and they show up in this list.</li>`;
+      : `<li class="empty">Nothing here yet. Mark problems Missed in the earlier steps and they show up in this list.</li>`;
   }
   $("#sheetRoot").innerHTML = `
     <div id="sheetBg"></div>
@@ -521,7 +523,7 @@ function openSheet(id) {
       <div class="when">${esc(s.zone.name)} · ${esc(fmt(s.zone.start))} – ${esc(fmt(s.zone.end))}</div>
       ${s.note ? `<div class="nt" style="margin-top:8px">${esc(s.note)}</div>` : ""}
       ${s.how ? `<div class="how"><b>How</b>${esc(s.how)}</div>` : ""}
-      ${graded ? `<div class="lg"><b>Clean</b> solved alone, no hints, in interview time. <b>Shaky</b> solved, but needed a hint, extra time or retries. <b>Missed</b> had to see the solution.</div>` : ""}
+      ${graded ? `<div class="lg"><b>Clean</b> solved alone, no hints, in interview time. <b>Missed</b> needed a hint, extra time, or the solution.</div>` : ""}
       ${probs ? `<ul class="pl">${probs}</ul>` : ""}
       <div class="row">
         ${s.link ? `<a class="btn g" href="${esc(s.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}
