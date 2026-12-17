@@ -56,8 +56,10 @@
     "b-win:1": "missed",
     "b-stk:0": "missed"
   },
-  "redo": {},
+  "redo": {
+    "r-2|b-arr:1": 1
+  },
   "retry": {},
   "miss": {},
-  "updatedAt": "2026-12-17T05:23:17.627Z"
+  "updatedAt": "2026-12-17T06:17:30.573Z"
 }
