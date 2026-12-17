@@ -495,7 +495,7 @@ function openSheet(id) {
   }).join("");
   if (s.redoFrom) {
     const row = (x) => {
-      const st = retryState(x.rk), solved = !!PROG.redo[x.rk], hasRetry = !solved && !!PROG.retry[x.rk];
+      const st = retryState(x.rk), solved = !!PROG.redo[x.rk], hasRetry = st === "wait";
       const n = missCount(x), lab = n >= 2 ? `Missed ${n} times` : "Missed again";
       const note = st === "wait" ? `<div class="rn">${lab}. Try it again on ${esc(fmt(PROG.retry[x.rk]))}.</div>`
         : st === "due" ? `<div class="rn hot">${lab}. Time to retry it.</div>` : "";
