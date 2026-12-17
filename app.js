@@ -411,8 +411,13 @@ function refreshMap() {
     node.textContent = done ? "✓" : node.dataset.n;
     lbl.classList.toggle("done", done);
     let cnt = s.problems && s.type !== "apply" ? `${probCount(s)}/${s.problems.length}` : "";
-    if (s.redoFrom) { const ri = redoItems(s); cnt = ri.length ? `${redoDone(ri)}/${ri.length}` : ""; }
-    $(".s", lbl).innerHTML = `<span>${esc(s.src)}${s.optional ? " · optional" : ""}</span>${cnt ? `<b>${cnt}</b>` : ""}`;
+    let nd = 0;
+    if (s.redoFrom) {
+      const ri = redoItems(s);
+      cnt = ri.length ? `${redoDone(ri)}/${ri.length}` : "";
+      nd = ri.filter((x) => retryState(x.rk) === "due").length;
+    }
+    $(".s", lbl).innerHTML = `<span>${esc(s.src)}${s.optional ? " · optional" : ""}</span>${nd ? `<b class="dn">${nd} to redo</b>` : ""}${cnt ? `<b>${cnt}</b>` : ""}`;
   });
   ROAD.zones.forEach((z) => {
     const req = z.steps.filter((s) => !s.optional);
@@ -453,7 +458,7 @@ function updateStats() {
   $("#prepStats").innerHTML = `
     <div class="pstats"><span class="chip">${d}/${steps.length} steps</span>${state}
     ${cur ? `<span class="chip">Now: ${esc(cur.name)}</span>` : ""}
-    ${nDue ? `<button type="button" class="chip due" id="retryChip">${nDue} retry${nDue > 1 ? "s" : ""} due</button>` : ""}
+    ${nDue ? `<button type="button" class="chip due" id="retryChip">${nDue} missed again · redo</button>` : ""}
     <span class="chip go">Apply ${esc(fmt(ROAD.applyStart))} · ${daysTo(ROAD.applyStart)}d</span></div>
     <div class="pbar"><i style="width:${pct}%"></i></div>`;
   const retryChip = $("#retryChip");
@@ -488,16 +493,21 @@ function openSheet(id) {
     return `<li><div class="r1"><label${graded ? ' class="ro"' : ""}>${lead}${esc(p)}</label>${openA(probUrl(s, p), p)}</div>${pills}</li>`;
   }).join("");
   if (s.redoFrom) {
-    const rank = (x) => ({ due: 0, wait: 1 }[retryState(x.rk)] ?? 2);
-    const items = redoItems(s).sort((a, b) => rank(a) - rank(b));
+    const row = (x) => {
+      const st = retryState(x.rk), solved = !!PROG.redo[x.rk], hasRetry = !solved && !!PROG.retry[x.rk];
+      const note = st === "wait" ? `<div class="rn">Missed again. Try it again on ${esc(fmt(PROG.retry[x.rk]))}.</div>`
+        : st === "due" ? `<div class="rn hot">You missed this again. Time to retry it.</div>` : "";
+      return `<li><div class="r1"><label class="ro">${esc(x.p)}<span class="bd ${x.g}">${x.g === "missed" ? "Missed" : "Shaky"} before</span></label>${openA(x.url, x.p)}</div>
+        <div class="gr"><button type="button" class="gb clean${solved ? " on" : ""}" data-solve="${esc(x.rk)}">Solved alone</button><button type="button" class="gb missed${hasRetry ? " on" : ""}" data-retry="${esc(x.rk)}">Missed again</button></div>${note}</li>`;
+    };
+    const items = redoItems(s);
+    const groups = [
+      ["Redo now", items.filter((x) => !PROG.redo[x.rk] && retryState(x.rk) !== "wait")],
+      ["Come back later", items.filter((x) => retryState(x.rk) === "wait")],
+      ["Solved", items.filter((x) => PROG.redo[x.rk])],
+    ];
     probs = items.length
-      ? items.map((x) => {
-        const st = retryState(x.rk);
-        const badge = st === "due" ? `<span class="bd due">Due</span>`
-          : st === "wait" ? `<span class="bd wait">Retry ${esc(fmt(PROG.retry[x.rk]))}</span>` : "";
-        return `<li><div class="r1"><label><input type="checkbox" data-r="${esc(x.rk)}" ${PROG.redo[x.rk] ? "checked" : ""}>${esc(x.p)}<span class="bd ${x.g}">${x.g === "missed" ? "Missed" : "Shaky"}</span></label>${openA(x.url, x.p)}</div>
-          <div class="r2">${badge}<button type="button" class="rb" data-retry="${esc(x.rk)}">Missed again</button></div></li>`;
-      }).join("")
+      ? groups.filter(([, g]) => g.length).map(([t, g]) => `<li class="gh">${t} · ${g.length}</li>${g.map(row).join("")}`).join("")
       : `<li class="empty">Nothing here yet. Mark problems Shaky or Missed in the earlier steps and they show up in this list.</li>`;
   }
   $("#sheetRoot").innerHTML = `
@@ -550,9 +560,10 @@ function openSheet(id) {
     paintSt(i);
     syncBtn();
   });
-  $$("#sheet input[data-r]").forEach((c) => c.onchange = () => {
-    if (c.checked) { PROG.redo[c.dataset.r] = 1; delete PROG.retry[c.dataset.r]; }
-    else delete PROG.redo[c.dataset.r];
+  $$("#sheet button[data-solve]").forEach((b) => b.onclick = () => {
+    const rk = b.dataset.solve;
+    if (PROG.redo[rk]) delete PROG.redo[rk];
+    else { PROG.redo[rk] = 1; delete PROG.retry[rk]; }
     saveProg(); refreshMap();
     openSheet(id);
   });

@@ -7,7 +7,7 @@
       "bullets": [
         {
           "k": "site",
-          "text": "Redo list: Missed again schedules the problem for 6 days later. A red chip appears on the map when it is due."
+          "text": "Redo list: each problem now has Solved alone / Missed again. Missed again moves it to Come back later for 6 days, then it shows as to redo on the map."
         }
       ]
     },
