@@ -518,6 +518,7 @@ function openSheet(id) {
       <div class="when">${esc(s.zone.name)} · ${esc(fmt(s.zone.start))} – ${esc(fmt(s.zone.end))}</div>
       ${s.note ? `<div class="nt" style="margin-top:8px">${esc(s.note)}</div>` : ""}
       ${s.how ? `<div class="how"><b>How</b>${esc(s.how)}</div>` : ""}
+      ${graded ? `<div class="lg"><b>Clean</b> solved alone, no hints, in interview time. <b>Shaky</b> solved, but needed a hint, extra time or retries. <b>Missed</b> had to see the solution.</div>` : ""}
       ${probs ? `<ul class="pl">${probs}</ul>` : ""}
       <div class="row">
         ${s.link ? `<a class="btn g" href="${esc(s.link)}" target="_blank" rel="noopener">Open ↗</a>` : ""}
