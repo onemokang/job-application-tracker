@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-18T01:44Z",
+      "date": "2026-12-17",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "link",
+          "text": "Ramp: posting closed → Sr SWE, Product Foundations, Remote (US)"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17T01:40Z",
       "date": "2026-12-16",
       "source": "site",
@@ -238,28 +249,6 @@
         {
           "k": "new",
           "text": "Coinbase: +1 new role (e.g. SWE)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-18T19:00Z",
-      "date": "2026-11-18",
-      "source": "robot",
-      "bullets": [
-        {
-          "k": "new",
-          "text": "Snowflake: +1 new role (e.g. SWE - Customer Experience Engineering)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-18T03:51Z",
-      "date": "2026-11-17",
-      "source": "robot",
-      "bullets": [
-        {
-          "k": "new",
-          "text": "Ramp: +1 new role (e.g. Sr SWE, Product Foundations)"
         }
       ]
     }
