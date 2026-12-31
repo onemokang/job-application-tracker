@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "2026-12-31T18:03Z",
+      "date": "2026-12-31",
+      "source": "robot",
+      "bullets": [
+        {
+          "k": "pay",
+          "text": "DoorDash: base pay $168K–$247K → $175K–$258K"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29T04:24Z",
       "date": "2026-12-28",
       "source": "robot",
@@ -238,17 +249,6 @@
         {
           "k": "new",
           "text": "Anthropic: +1 new role (e.g. SWE, Model-to-Product Behavior Engineering)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-20T18:45Z",
-      "date": "2026-11-20",
-      "source": "robot",
-      "bullets": [
-        {
-          "k": "new",
-          "text": "DoorDash: +1 new role (e.g. Sr SWE, Motion Planning – DOT)"
         }
       ]
     }
