@@ -44,7 +44,8 @@
     "b-win:1": 1,
     "b-stk:0": 1,
     "dsa-b:0": 1,
-    "dsa-b:1": 1
+    "dsa-b:1": 1,
+    "b-ll:0": 1
   },
   "grade": {
     "b-arr:0": "clean",
@@ -58,7 +59,8 @@
     "b-two:3": "missed",
     "b-win:0": "missed",
     "b-win:1": "missed",
-    "b-stk:0": "missed"
+    "b-stk:0": "missed",
+    "b-ll:0": "missed"
   },
   "redo": {
     "r-2|b-arr:1": 1,
@@ -84,5 +86,5 @@
     "r-2|b-win:1": 1,
     "r-2|b-arr:4": 1
   },
-  "updatedAt": "2026-12-28T22:53:02.192Z"
+  "updatedAt": "2026-12-31T22:18:20.998Z"
 }
